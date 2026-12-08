@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-07T23:20:35.620733+00:00",
-  "cutoff_utc": "2026-11-27T23:20:35.620733+00:00",
+  "generated_at": "2026-12-08T21:36:06.238413+00:00",
+  "cutoff_utc": "2026-11-28T21:36:06.238413+00:00",
   "lookback_days": 10,
   "scorer": "lexicon",
   "ingest": {
     "mode": "apify",
     "actor_id": "apify/cheerio-scraper",
     "actor_actId": "YrQuEkowkNCLdk4j2",
-    "run_id": "Ut0gZDg2EflaTUtxE",
-    "dataset_id": "jdRKX4pekfLcsxw82",
+    "run_id": "WUNye4i9a7YRt4syj",
+    "dataset_id": "Ff8dOeqX7mnLtYLmz",
     "status": "SUCCEEDED",
-    "started_at": "2026-12-07T23:20:38.201Z",
-    "finished_at": "2026-12-07T23:41:08.579Z",
+    "started_at": "2026-12-08T21:36:07.869Z",
+    "finished_at": "2026-12-08T21:54:48.217Z",
     "requests_finished": null,
     "requests_failed": null,
-    "console_url": "https://console.apify.com/view/runs/Ut0gZDg2EflaTUtxE",
-    "items": 811,
-    "records_path": "/home/runner/work/hs-sentiment-agent/hs-sentiment-agent/outputs/raw/records_20261207T232035Z.json.gz",
-    "records": 811
+    "console_url": "https://console.apify.com/view/runs/WUNye4i9a7YRt4syj",
+    "items": 844,
+    "records_path": "/home/runner/work/hs-sentiment-agent/hs-sentiment-agent/outputs/raw/records_20261208T213606Z.json.gz",
+    "records": 844
   },
   "news_provider": "exa",
   "exchanges": [
@@ -56,75 +56,75 @@
     }
   ],
   "counts": {
-    "posts": 56861,
-    "news": 230,
+    "posts": 59667,
+    "news": 232,
     "posts_by_source": [
       {
         "exchange": "HKEX",
         "source": "lihkg",
-        "n": 51
+        "n": 71
       },
       {
         "exchange": "HKEX",
         "source": "telegram",
-        "n": 307
+        "n": 326
       },
       {
         "exchange": "KRX",
         "source": "naver",
-        "n": 56333
+        "n": 59096
       },
       {
         "exchange": "KRX",
         "source": "telegram",
-        "n": 170
+        "n": 174
       }
     ]
   },
   "coverage": {
     "000660.KS|naver": {
-      "oldest": "2026-11-27T23:22:20+00:00",
-      "posts": 24496,
+      "oldest": "2026-11-28T21:37:01+00:00",
+      "posts": 25675,
       "complete": true
     },
     "000660.KS|telegram": {
-      "oldest": "2026-11-28T02:55:08+00:00",
-      "posts": 42,
+      "oldest": "2026-11-29T06:35:06+00:00",
+      "posts": 43,
       "complete": true
     },
     "005380.KS|naver": {
-      "oldest": "2026-11-27T23:27:11+00:00",
-      "posts": 2645,
+      "oldest": "2026-11-28T22:03:11+00:00",
+      "posts": 2912,
       "complete": true
     },
     "005380.KS|telegram": {
       "oldest": "2026-11-30T06:42:22+00:00",
-      "posts": 25,
+      "posts": 26,
       "complete": true
     },
     "005930.KS|naver": {
-      "oldest": "2026-11-27T23:20:52+00:00",
-      "posts": 24372,
+      "oldest": "2026-11-28T21:37:29+00:00",
+      "posts": 25295,
       "complete": true
     },
     "005930.KS|telegram": {
       "oldest": "2026-11-29T04:44:03+00:00",
-      "posts": 48,
+      "posts": 49,
       "complete": true
     },
     "035420.KS|naver": {
-      "oldest": "2026-11-27T23:48:00+00:00",
-      "posts": 3886,
+      "oldest": "2026-11-28T22:14:40+00:00",
+      "posts": 4199,
       "complete": true
     },
     "035420.KS|telegram": {
       "oldest": "2026-12-01T00:03:46+00:00",
-      "posts": 53,
+      "posts": 54,
       "complete": true
     },
     "035720.KS|naver": {
-      "oldest": "2026-11-28T00:47:51+00:00",
-      "posts": 934,
+      "oldest": "2026-11-28T23:00:53+00:00",
+      "posts": 1015,
       "complete": true
     },
     "035720.KS|telegram": {
@@ -134,7 +134,7 @@
     },
     "0700.HK|telegram": {
       "oldest": "2026-11-30T23:32:11+00:00",
-      "posts": 39,
+      "posts": 41,
       "complete": true
     },
     "1211.HK|lihkg": {
@@ -144,27 +144,32 @@
     },
     "1211.HK|telegram": {
       "oldest": "2026-11-30T04:41:36+00:00",
-      "posts": 50,
+      "posts": 56,
+      "complete": true
+    },
+    "1810.HK|lihkg": {
+      "oldest": "2026-12-08T00:05:47+00:00",
+      "posts": 26,
       "complete": true
     },
     "1810.HK|telegram": {
       "oldest": "2026-11-30T02:42:49+00:00",
-      "posts": 59,
+      "posts": 67,
       "complete": true
     },
     "3690.HK|telegram": {
-      "oldest": "2026-11-28T09:41:55+00:00",
-      "posts": 83,
+      "oldest": "2026-11-29T11:19:02+00:00",
+      "posts": 85,
       "complete": true
     },
     "9988.HK|lihkg": {
-      "oldest": "2026-11-28T00:59:22+00:00",
-      "posts": 30,
+      "oldest": "2026-11-28T23:57:23+00:00",
+      "posts": 24,
       "complete": true
     },
     "9988.HK|telegram": {
-      "oldest": "2026-11-28T07:39:32+00:00",
-      "posts": 76,
+      "oldest": "2026-11-29T16:41:15+00:00",
+      "posts": 77,
       "complete": true
     }
   },
@@ -174,108 +179,108 @@
       "name": "Tencent Holdings",
       "exchange": "HKEX",
       "currency": "HKD",
-      "price": 339.20001220703125,
-      "price_date": "2026-12-07",
-      "ret_1d": 0.014252076947051329,
-      "ret_5d": -0.05728943050652635,
-      "mentions": 39,
+      "price": 349.4,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.029627457794498824,
+      "ret_5d": -0.0017157567835024423,
+      "mentions": 41,
       "mentions_by_source": {
-        "telegram": 39
+        "telegram": 41
       },
       "sent_by_source": {
-        "telegram": 0.0968704857078485
+        "telegram": 0.13162061672576647
       },
-      "engagement": 94.58734161025666,
-      "sentiment_social": 0.0968704857078485,
-      "sentiment_news": 0.04392634104718374,
-      "sentiment_score": 0.0836344495426823,
+      "engagement": 96.64615472123512,
+      "sentiment_social": 0.13162061672576647,
+      "sentiment_news": 0.4968504740086763,
+      "sentiment_score": 0.22292808104649392,
       "sentiment_label": "Bullish",
-      "sentiment_momentum": 0.6574580984392225,
+      "sentiment_momentum": 0.5182781125292044,
       "after_close_posts": 3,
-      "after_close_sentiment": 0.7499140316473899,
+      "after_close_sentiment": 0.12664965408507498,
       "news_count": 24,
-      "mention_z": 1.26667426421047,
-      "pred_session": "2026-12-08",
-      "pred_close": 337.13130554434196,
-      "pred_ret": -0.0061174547440471985,
-      "pred_ret_price_only": -0.0035649851636341203,
-      "pred_low_68": 330.67773350665453,
-      "pred_high_68": 343.7108267700922,
+      "mention_z": 0.795606778803599,
+      "pred_session": "2026-12-09",
+      "pred_close": 348.2520221562078,
+      "pred_ret": -0.003290978434622908,
+      "pred_ret_price_only": -0.004991313264178574,
+      "pred_low_68": 340.8449542801405,
+      "pred_high_68": 355.82005663551126,
       "direction": "Down",
       "position": "FLAT",
-      "reason": "model and crowd disagree",
+      "reason": "predicted move below noise",
       "entry": null,
       "stop": null,
       "target": null,
       "rr": null,
       "levels": {
-        "price": 339.20001220703125,
-        "atr": 12.414280482700892,
+        "price": 349.4,
+        "atr": 12.81427961077009,
         "pivots": {
-          "P": 340.40000406901044,
-          "R1": 345.80000813802087,
-          "S1": 333.80000813802087,
-          "R2": 352.40000406901044,
-          "S2": 328.40000406901044
+          "P": 348.2,
+          "R1": 354.0,
+          "S1": 343.59999999999997,
+          "R2": 358.6,
+          "S2": 337.79999999999995
         },
         "poc": 443.0666700998942,
         "support": 333.0,
         "support_touches": 1,
-        "resistance": 359.79998779296875,
-        "resistance_touches": 1,
+        "resistance": 376.6000061035156,
+        "resistance_touches": 2,
         "swing_levels": [
           {
             "price": 438.2000020345052,
             "touches": 12,
-            "strength": 13.754189944134078
+            "strength": 13.743016759776536
           },
           {
             "price": 481.34285627092635,
             "touches": 7,
-            "strength": 7.826815642458101
+            "strength": 7.815642458100559
           },
           {
             "price": 460.8000030517578,
             "touches": 4,
-            "strength": 5.418994413407821
+            "strength": 5.407821229050279
           },
           {
             "price": 419.59999593098956,
             "touches": 3,
-            "strength": 4.396648044692737
+            "strength": 4.385474860335195
           },
           {
             "price": 376.6000061035156,
             "touches": 2,
-            "strength": 3.7094972067039107
+            "strength": 3.6983240223463687
           },
           {
             "price": 411.1000061035156,
             "touches": 2,
-            "strength": 3.541899441340782
+            "strength": 3.5307262569832405
           },
           {
             "price": 520.8333333333334,
             "touches": 3,
-            "strength": 3.223463687150838
+            "strength": 3.212290502793296
           },
           {
             "price": 496.29998779296875,
             "touches": 2,
-            "strength": 3.0391061452513966
+            "strength": 3.027932960893855
           }
         ],
         "crowd_levels": [
+          {
+            "price": 350.0,
+            "mentions": 3
+          },
           {
             "price": 342.0,
             "mentions": 3
           },
           {
-            "price": 259.0,
-            "mentions": 2
-          },
-          {
-            "price": 350.0,
+            "price": 341.0,
             "mentions": 2
           }
         ]
@@ -305,7 +310,7 @@
             "score": 0.66,
             "text": "【腾讯云：TokenHub生文类模型按量计费结算时效由小时级提升至分钟级】金十数据12月7日讯，腾讯云宣布，大模型服务平台TokenHub将于北京时间2026年12月10日起，对生文类模型后付费（按量计费）资源的计费结算时效进行调整：由按小时聚合结算和出账升级为分钟级聚合结算和出账。本次调整由平台自动完成，用户无需进行",
             "url": "https://t.me/jin10data/1507304",
-            "w": 3.5
+            "w": 3.6
           }
         ],
         "bear": [
@@ -319,69 +324,69 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-04 03:50",
-            "score": -0.96,
-            "text": "港股恒生科技指数午盘前跌势加速，现跌超1%，天数智芯(09903.HK)跌超5.5%，携程集团(09961.HK)跌近5%，腾讯音乐(01698.HK)跌超3.5%。",
-            "url": "https://t.me/jin10data/1505552",
-            "w": 3.4
+            "ts": "2026-12-01 06:42",
+            "score": -1.0,
+            "text": "恒指走勢丨午後續跌逾百點 內房股逆市高走 A股今低走，港股連升3日後，在12月首個交易日出現回吐，恒指低開低走，一度跌逾300點，大市在午後初段續跌逾百點。恒指低開261點，報22640點，跌勢隨後擴大至最多305點，低見22596點後喘穩。內地公布11月RatingDog製造業PMI勝預期，大市跌幅逐步收窄至約百點，",
+            "url": "https://t.me/hkej_news/246821",
+            "w": 1.0
           },
           {
             "source": "telegram",
-            "ts": "2026-12-04 01:14",
-            "score": -0.38,
-            "text": "【MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署】金十数据12月4日讯，MiniMax M4模型正式发布，拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型，目前，M4已在华为昇腾950DT和阿里平头哥真武M890超节点上进行推理部署与优化。据测试，在每位用",
-            "url": "https://t.me/jin10data/1505388",
-            "w": 3.1
+            "ts": "2026-12-04 05:03",
+            "score": -1.0,
+            "text": "恒指走勢丨半日跌136點 MiniMax逆市漲27% 港股連跌3日後，仍未止瀉，恒指反覆偏軟，半日跌136點。恒指低開75點，報22461點，隨後一度回穩，最多升53點或0.24%，高見22590點後再出現沽壓，淡友發惡下，大市回軟，最多跌171點，低見22364點，恒指半日收報22400點，跌136點或0.61%。國",
+            "url": "https://t.me/hkej_news/247162",
+            "w": 1.0
           }
         ]
       },
       "news": [
         {
-          "title": "Tencent Holdings stock: BofA keeps Buy rating, HKD 700 target",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tencent-holdings-stock-bofa-keeps-buy-rating-hkd-700-target/70654983",
-          "ts": "2026-12-07",
-          "score": 0.92,
-          "provider": "exa"
-        },
-        {
-          "title": "BofA Securities: Maintains \"Buy\" Rating on Tencent with a… | Longbridge",
-          "url": "https://longbridge.com/en/news/307917533",
-          "ts": "2026-12-07",
+          "title": "Tencent Stocks Rise 3.01% as Bank of America Calls Peak Pain on AI Spending",
+          "url": "https://uk.finance.yahoo.com/news/tencent-stocks-rise-3-01-200923999.html",
+          "ts": "2026-12-08",
           "score": 0.54,
           "provider": "exa"
         },
         {
-          "title": "《異動股》美團升4%騰訊升2%，政治局會議重申穩市兼促資本市場發展 - 股票 財經新聞 - etnet 經濟通|香港新聞財經資訊和生活平台",
-          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?code=700&newsid=20261207329&page=1&section=related",
-          "ts": "2026-12-07",
-          "score": 1.0,
+          "title": "TENCENT HOLDINGS | Brief: Tencent, EU Fund Invest In AI Coding Startup Lovable At $13 Billion Valuation - Bloomberg News",
+          "url": "https://www.stockopedia.com/share-prices/tencent-holdings-HKG:700/news/brief-tencent-eu-fund-invest-in-ai-coding-startup-lovable-at-13-billion-valuation-bloomberg-news-019ff579-02e9-7713-af9a-bf03a610166c/",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "腾讯涨近1%再破顶获瑞银升目标爽报  12月07日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_29267.html",
-          "ts": "2026-12-07",
-          "score": 1.0,
+          "title": "TENCENT HOLDINGS | Brief: Tencent, EU Fund Invest In AI Coding Startup Lovable At $13 Billion Valuation - Bloomberg News",
+          "url": "https://www.stockopedia.com/share-prices/tencent-holdings-PNK:TCEHY/news/brief-tencent-eu-fund-invest-in-ai-coding-startup-lovable-at-13-billion-valuation-bloomberg-news-019ff579-02e9-7713-af9a-bf03a610166c/",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "腾讯(00700-HK)：暂未有股份拆细计划爽报  12月07日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_55690.html",
-          "ts": "2026-12-07",
-          "score": 0.38,
+          "title": "腾讯控股（00700）涨3.30% 机构看好其AI转型、短剧等变现潜力_大风号_凤凰网",
+          "url": "https://feng.ifeng.com/c/8yghCvKvBW3",
+          "ts": "2026-12-08",
+          "score": 0.98,
           "provider": "exa"
         },
         {
-          "title": "港股午后突升百点工行跌幅收窄爽报  12月06日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_20748.html",
-          "ts": "2026-12-06",
-          "score": -0.38,
+          "title": "騰訊控股股價今日為何大漲？ 作者 Investing.com",
+          "url": "https://hk.investing.com/news/stock-market-news/article-93CH-1794727",
+          "ts": "2026-12-08",
+          "score": 0.83,
+          "provider": "exa"
+        },
+        {
+          "title": "Why is Tencent stock rallying today? By Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-tencent-stock-rallying-today-93CH-5072510",
+          "ts": "2026-12-08",
+          "score": 0.83,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is bullish (+0.08) across 39 posts and improving; sources agree (telegram +0.10). The model forecasts 337.13 for 2026-12-08 (-0.61%, 68% range 330.68–343.71), with support at 333.00 and resistance at 359.80. Position: FLAT (model and crowd disagree).",
-        "key_risk": "Sentiment and forecast point different ways.",
+        "thesis": "The crowd is bullish (+0.22) across 41 posts and improving; sources agree (telegram +0.13). The model forecasts 348.25 for 2026-12-09 (-0.33%, 68% range 340.84–355.82), with support at 333.00 and resistance at 376.60. Position: FLAT (predicted move below noise).",
+        "key_risk": "Thin evidence: few posts.",
         "confidence": "low",
         "author": "template"
       }
@@ -391,36 +396,36 @@
       "name": "Alibaba Group",
       "exchange": "HKEX",
       "currency": "HKD",
-      "price": 84.55000305175781,
-      "price_date": "2026-12-07",
-      "ret_1d": 0.009506940733532865,
-      "ret_5d": -0.05129325829343134,
-      "mentions": 106,
+      "price": 85.8,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.014675895055208166,
+      "ret_5d": -0.017904012617586673,
+      "mentions": 101,
       "mentions_by_source": {
-        "lihkg": 30,
-        "telegram": 76
+        "lihkg": 24,
+        "telegram": 77
       },
       "sent_by_source": {
-        "lihkg": 0.005172969581822354,
-        "telegram": -0.07033576738045363
+        "lihkg": -0.010642042689349209,
+        "telegram": -0.06090078403107403
       },
-      "engagement": 231.98128478035224,
-      "sentiment_social": -0.051260512825587336,
-      "sentiment_news": 0.11339946353478354,
-      "sentiment_score": -0.010095518735494618,
+      "engagement": 220.10614423459492,
+      "sentiment_social": -0.050033415231039415,
+      "sentiment_news": 0.3136746898675499,
+      "sentiment_score": 0.04089361104360792,
       "sentiment_label": "Neutral",
-      "sentiment_momentum": -0.15632748378529757,
-      "after_close_posts": 9,
-      "after_close_sentiment": 0.1024076171562746,
-      "news_count": 24,
-      "mention_z": 0.7720583860459419,
-      "pred_session": "2026-12-08",
-      "pred_close": 84.02895666159715,
-      "pred_ret": -0.006181649836556984,
-      "pred_ret_price_only": -0.0028291321569594713,
-      "pred_low_68": 81.79819407701729,
-      "pred_high_68": 86.32055557349342,
-      "direction": "Down",
+      "sentiment_momentum": 0.052107492168305354,
+      "after_close_posts": 6,
+      "after_close_sentiment": 0.0,
+      "news_count": 23,
+      "mention_z": 1.1838960693463718,
+      "pred_session": "2026-12-09",
+      "pred_close": 85.608396527013,
+      "pred_ret": -0.0022356378879125906,
+      "pred_ret_price_only": -0.003990768080844223,
+      "pred_low_68": 83.34296699111479,
+      "pred_high_68": 87.93540499593225,
+      "direction": "Flat",
       "position": "FLAT",
       "reason": "predicted move below noise",
       "entry": null,
@@ -428,14 +433,14 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 84.55000305175781,
-        "atr": 3.7642854963030135,
+        "price": 85.8,
+        "atr": 3.839285496303013,
         "pivots": {
-          "P": 84.76666768391927,
-          "R1": 86.48333231608072,
-          "S1": 82.83333841959634,
-          "R2": 88.41666158040364,
-          "S2": 81.11667378743489
+          "P": 85.2,
+          "R1": 86.9,
+          "S1": 84.10000000000001,
+          "R2": 88.0,
+          "S2": 82.4
         },
         "poc": 106.0681258201599,
         "support": 79.5,
@@ -446,51 +451,51 @@
           {
             "price": 106.7999984741211,
             "touches": 10,
-            "strength": 11.754189944134078
+            "strength": 11.743016759776536
           },
           {
             "price": 128.9749994277954,
             "touches": 8,
-            "strength": 9.1731843575419
+            "strength": 9.162011173184357
           },
           {
-            "price": 118.83333333333333,
-            "touches": 6,
-            "strength": 7.418994413407821
+            "price": 119.06000061035157,
+            "touches": 5,
+            "strength": 6.407821229050279
           },
           {
             "price": 88.97500228881836,
             "touches": 2,
-            "strength": 3.9441340782122905
+            "strength": 3.932960893854749
           },
           {
             "price": 95.20000076293945,
             "touches": 2,
-            "strength": 3.7094972067039107
+            "strength": 3.6983240223463687
           },
           {
             "price": 79.5,
             "touches": 1,
-            "strength": 2.888268156424581
+            "strength": 2.877094972067039
           },
           {
             "price": 113.19999694824219,
             "touches": 1,
-            "strength": 2.5865921787709496
+            "strength": 2.5754189944134076
           },
           {
             "price": 144.0,
             "touches": 1,
-            "strength": 1.4134078212290504
+            "strength": 1.4022346368715084
           }
         ],
         "crowd_levels": [
           {
-            "price": 64.0,
-            "mentions": 7
+            "price": 87.0,
+            "mentions": 6
           },
           {
-            "price": 87.0,
+            "price": 86.0,
             "mentions": 6
           },
           {
@@ -502,14 +507,6 @@
       "flags": [],
       "top_posts": {
         "bull": [
-          {
-            "source": "telegram",
-            "ts": "2026-11-29 19:58",
-            "score": 0.38,
-            "text": "【库什纳关联豪华地产项目惹争议，阿尔巴尼亚首都爆发大规模骚乱】金十数据11月30日讯，据外媒报道，当地时间周六，数万名民众聚集在阿尔巴尼亚首都地拉那，抗议者试图冲击阿尔巴尼亚中央银行，并砸碎了银行的窗户。这标志着一场抗议运动出现新的暴力升级。该运动最初由一项与特朗普女婿贾里德·库什纳有关联的豪华房地产交易引发，如今已演",
-            "url": "https://t.me/jin10data/1500203",
-            "w": 3.6
-          },
           {
             "source": "telegram",
             "ts": "2026-12-07 14:36",
@@ -525,17 +522,17 @@
             "text": "港股明星科网股午后拉升，携程集团(09961.HK)、美团(03690.HK)双双涨超5%，百度(09888.HK)、哔哩哔哩(09626.HK)、腾讯控股(00700.HK)、阿里巴巴(09988.HK)等个股跟涨。",
             "url": "https://t.me/jin10data/1507445",
             "w": 3.3
+          },
+          {
+            "source": "telegram",
+            "ts": "2026-12-08 14:35",
+            "score": 0.38,
+            "text": "热门中概股涨跌不一，哔哩哔哩(BILI.O)涨超2%，拼多多(PDD.O)、台积电(TSM.N)涨近1%，阿里巴巴(BABA.N)涨0.6%；理想汽车(LI.O)跌4.5%，蔚来汽车(NIO.N)跌2.9%。",
+            "url": "https://t.me/jin10data/1509217",
+            "w": 3.3
           }
         ],
         "bear": [
-          {
-            "source": "lihkg",
-            "ts": "2026-11-28 00:59",
-            "score": -0.38,
-            "text": "蘇民峰師父算出阿里巴巴要越跌越買，2027年阿里巴巴大翻身",
-            "url": "https://lihkg.com/thread/4185504/page/1",
-            "w": 4.4
-          },
           {
             "source": "telegram",
             "ts": "2026-12-04 18:49",
@@ -546,60 +543,68 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-05 01:41",
-            "score": -0.92,
-            "text": "【英伟达正调查前高管与超微电脑前高管往来】金十数据12月5日讯，英伟达周五表示，将推迟一份重要证券申报文件的提交。这家AI芯片巨头的首席执行官黄仁勋身陷丑闻，市场由此对公司前景产生担忧。英伟达在向美国证券交易委员会提交的延期申报通知中称，尽管黄仁勋已经回归执掌公司，但针对他的调查仍在进行。公司还首次披露，正在调查前高管",
-            "url": "https://t.me/jin10data/1506625",
-            "w": 3.8
+            "ts": "2026-12-04 21:04",
+            "score": -1.0,
+            "text": "【美股收盘：三大股指低收 英伟达跌超7%】金十数据12月5日讯，美股周五收盘，道指初步收跌0.78%，标普500指数跌1.48%，纳指跌2.37%；费城半导体指数跌6.4%，Arm(ARM.O)跌10.15%，AMD(AMD.O)跌8.01%，英伟达(NVDA.O)跌7.81%，美光科技(MU.O)跌4.47%。纳斯达",
+            "url": "https://t.me/jin10data/1506535",
+            "w": 3.6
+          },
+          {
+            "source": "telegram",
+            "ts": "2026-12-08 19:08",
+            "score": -0.38,
+            "text": "【特朗普将赴佛州海湖庄园度过假期 停留23天创纪录】金十数据12月9日讯，据《华尔街日报》报道，特朗普政府官员透露，美国总统特朗普将于当地时间本周六离开白宫，前往佛罗里达州海湖庄园，预计明年1月初才返回华盛顿。此次行程长达23天，将创下特朗普总统任内在该州连续停留时间最长的纪录。特朗普将于下周初在迈阿密地区主持为期两天",
+            "url": "https://t.me/jin10data/1509402",
+            "w": 3.5
           }
         ]
       },
       "news": [
         {
-          "title": "阿里巴巴收涨1.24%，成交额5.97亿美元_新浪财经_新浪网",
-          "url": "https://finance.sina.com.cn/stock/usstock/notice/2026-12-08/doc-inkckhyt6725211.shtml",
-          "ts": "2026-12-07",
-          "score": 0.92,
+          "title": "傑富瑞重申阿里巴巴買入評級，看好阿里雲與平頭哥前景 作者 Investing.com",
+          "url": "https://hk.investing.com/news/analyst-ratings/article-93CH-1795863",
+          "ts": "2026-12-08",
+          "score": 0.98,
           "provider": "exa"
         },
         {
-          "title": "Alibaba Shares Fall After $12 Billion Offering to Fund AI and Cloud Expansion - Beijing Post",
-          "url": "https://beijingpost.com/alibaba-shares-fall-after-12-billion-offering-to-fund-ai-and-cloud-expansion",
-          "ts": "2026-12-07",
-          "score": -0.83,
+          "title": "Alibaba Wins S&P Affirmation as Its AI Video Bet Starts Charging by the Second",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/alibaba-wins-s-und-p-affirmation-as-its-ai-video-bet-starts-charging-by-the-second/70657497",
+          "ts": "2026-12-08",
+          "score": -0.38,
+          "provider": "exa"
+        },
+        {
+          "title": "S&P Affirms BABA-W at A+ Rating with Stable Outlook",
+          "url": "https://www.aastocks.com/en/usq/quote/stock-news-content.aspx?id=NOW.1558645&symbol=BABA",
+          "ts": "2026-12-08",
+          "score": -0.2,
+          "provider": "exa"
+        },
+        {
+          "title": "AASTOCKS    Financial News",
+          "url": "https://secure.aastocks.com/en/mobile/News.aspx?NewsID=NOW.1558645&NewsSource=HK6&NewsType=",
+          "ts": "2026-12-08",
+          "score": 0.2,
           "provider": "exa"
         },
         {
           "title": "Alibaba Plans 80 Billion Hong Kong Dollar Share Sale to Fund Artificial Intelligence Expansion - Beijing Post",
           "url": "https://beijingpost.com/alibaba-plans-80-billion-hong-kong-dollar-share-sale-to-fund-artificial-intelligence-expansion",
-          "ts": "2026-12-07",
+          "ts": "2026-12-08",
           "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "GIC, Temasek buy combined US$1 bil in Alibaba stock from SoftBank sale",
-          "url": "https://theedgemalaysia.com/article/gic-temasek-buy-combined-us1-bil-alibaba-stock-softbank-sale",
-          "ts": "2026-12-07",
-          "score": 0.0,
-          "provider": "exa"
-        },
-        {
-          "title": "一週回顧 | 阿里巴巴-W 累跌 5.9%，多數機構給予買入｜長橋證券",
-          "url": "https://longbridge.com/zh-HK/news/307819504",
-          "ts": "2026-12-05",
-          "score": -0.83,
-          "provider": "exa"
-        },
-        {
-          "title": "Alibaba takes over China’s top hypermart chain for US$3.6 billion",
-          "url": "https://theedgemalaysia.com/article/alibaba-takes-over-chinas-top-hypermart-chain-us36-billion",
-          "ts": "2026-12-05",
-          "score": 0.92,
+          "title": "科指隨大市升0.8%，科技股個別走騰訊升3%、寧德時代挫6% - 股票 財經新聞 - etnet 經濟通|香港新聞財經資訊和生活平台",
+          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?amp%3Bpage=1&code=9988&newsid=20261208324&section=related",
+          "ts": "2026-12-08",
+          "score": 1.0,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is neutral (-0.01) across 106 posts and deteriorating; sources disagree (lihkg +0.01, telegram -0.07). The model forecasts 84.03 for 2026-12-08 (-0.62%, 68% range 81.80–86.32), with support at 79.50 and resistance at 88.98. Position: FLAT (predicted move below noise).",
+        "thesis": "The crowd is neutral (+0.04) across 101 posts and improving; sources disagree (lihkg -0.01, telegram -0.06). The model forecasts 85.61 for 2026-12-09 (-0.22%, 68% range 83.34–87.94), with support at 79.50 and resistance at 88.98. Position: FLAT (predicted move below noise).",
         "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
@@ -610,34 +615,36 @@
       "name": "Xiaomi Corp",
       "exchange": "HKEX",
       "currency": "HKD",
-      "price": 24.200000762939453,
-      "price_date": "2026-12-07",
-      "ret_1d": 0.007465828979621669,
-      "ret_5d": -0.0990596582815697,
-      "mentions": 59,
+      "price": 24.96,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.030921878812162795,
+      "ret_5d": -0.027658809739736334,
+      "mentions": 93,
       "mentions_by_source": {
-        "telegram": 59
+        "lihkg": 26,
+        "telegram": 67
       },
       "sent_by_source": {
-        "telegram": 0.10664770352363401
+        "lihkg": 0.0,
+        "telegram": 0.18810072802063635
       },
-      "engagement": 134.4254365593751,
-      "sentiment_social": 0.10664770352363401,
-      "sentiment_news": -0.0515086041666733,
-      "sentiment_score": 0.06710862660105718,
-      "sentiment_label": "Neutral",
-      "sentiment_momentum": 0.45257512347842754,
-      "after_close_posts": 3,
-      "after_close_sentiment": 0.27788486900405174,
+      "engagement": 195.9082063827634,
+      "sentiment_social": 0.14691752110641407,
+      "sentiment_news": 0.25240641751051757,
+      "sentiment_score": 0.17328974520743995,
+      "sentiment_label": "Bullish",
+      "sentiment_momentum": 0.4302874086322923,
+      "after_close_posts": 4,
+      "after_close_sentiment": 0.13739169974988275,
       "news_count": 24,
-      "mention_z": 0.11698272740232464,
-      "pred_session": "2026-12-08",
-      "pred_close": 24.111259595390404,
-      "pred_ret": -0.003673730169621877,
-      "pred_ret_price_only": 6.163713463105827e-05,
-      "pred_low_68": 23.470588859262723,
-      "pred_high_68": 24.76941855878804,
-      "direction": "Down",
+      "mention_z": 1.738053519795242,
+      "pred_session": "2026-12-09",
+      "pred_close": 24.95010215755152,
+      "pred_ret": -0.0003966268210387129,
+      "pred_ret_price_only": -0.00242060995366004,
+      "pred_low_68": 24.247115435927153,
+      "pred_high_68": 25.673470286279187,
+      "direction": "Flat",
       "position": "FLAT",
       "reason": "predicted move below noise",
       "entry": null,
@@ -645,63 +652,65 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 24.200000762939453,
-        "atr": 1.320000239780971,
+        "price": 24.96,
+        "atr": 1.35428587777274,
         "pivots": {
-          "P": 24.14666684468587,
-          "R1": 24.73333422342936,
-          "S1": 23.61333338419596,
-          "R2": 25.26666768391927,
-          "S2": 23.026666005452473
+          "P": 24.853333333333335,
+          "R1": 25.466666666666672,
+          "S1": 24.34666666666667,
+          "R2": 25.973333333333336,
+          "S2": 23.733333333333334
         },
         "poc": 26.73016639550527,
         "support": 23.579999923706055,
         "support_touches": 1,
-        "resistance": 25.65999984741211,
-        "resistance_touches": 7,
+        "resistance": 28.90266660054525,
+        "resistance_touches": 15,
         "swing_levels": [
           {
             "price": 28.90266660054525,
             "touches": 15,
-            "strength": 16.910614525139664
+            "strength": 16.899441340782122
           },
           {
             "price": 25.65999984741211,
             "touches": 7,
-            "strength": 8.899441340782122
+            "strength": 8.88826815642458
           },
           {
             "price": 32.43142890930176,
             "touches": 7,
-            "strength": 8.76536312849162
+            "strength": 8.754189944134078
           },
           {
             "price": 23.579999923706055,
             "touches": 1,
-            "strength": 2.541899441340782
+            "strength": 2.5307262569832405
           },
           {
             "price": 21.299999237060547,
             "touches": 1,
-            "strength": 1.7374301675977653
+            "strength": 1.7262569832402235
           }
         ],
         "crowd_levels": [
           {
-            "price": 20.0,
-            "mentions": 8
+            "price": 25.0,
+            "mentions": 11
           },
           {
             "price": 24.0,
-            "mentions": 8
+            "mentions": 10
           },
           {
-            "price": 25.0,
-            "mentions": 7
+            "price": 20.0,
+            "mentions": 8
           }
         ]
       },
-      "flags": [],
+      "flags": [
+        "buzz spike"
+      ],
       "top_posts": {
         "bull": [
           {
@@ -722,11 +731,11 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-02 17:58",
+            "ts": "2026-12-07 16:40",
             "score": 0.83,
-            "text": "也门胡塞武装：沙特战机在过去24小时内发动了124次空袭和导弹袭击，目标是首都萨那以及焦夫、塔伊兹、阿姆兰、拉赫季、萨达、伊卜、荷台达和马里卜省的民用设施。袭击由从海米斯穆谢特和塔伊夫基地起飞的“F-15”和“台风”战机实施，导弹袭击则来自奈季兰和吉赞，造成包括儿童和妇女在内的平民死伤。自沙特对我国升级军事行动以来，袭",
-            "url": "https://t.me/jin10data/1504037",
-            "w": 3.6
+            "text": "也门胡塞武装：过去24小时内，沙特空军出动F-15和\"台风\"战机，从海米斯穆谢特和塔伊夫基地起飞，对首都萨那及焦夫、塔伊兹、萨达、马里卜、拉赫季、贝达、伊卜、迈赫维特、扎马尔、哈杰等省份的民用目标实施了93次空袭和导弹打击，导弹攻击来自纳季兰和吉赞方向，造成平民伤亡。自针对我国升级军事行动以来，沙特-美国联军的空袭和导",
+            "url": "https://t.me/jin10data/1508139",
+            "w": 3.7
           }
         ],
         "bear": [
@@ -758,51 +767,51 @@
       },
       "news": [
         {
-          "title": "全球手機｜內存成本暴漲400% 「小米18」周四發佈兼預告加價 惟股價一個月蒸發兩成",
-          "url": "https://hk.finance.yahoo.com/news/%E5%85%A8%E7%90%83%E6%89%8B%E6%A9%9F-%E5%85%A7%E5%AD%98%E6%88%90%E6%9C%AC%E6%9A%B4%E6%BC%B2400-%E5%B0%8F%E7%B1%B318-%E5%91%A8%E5%9B%9B%E7%99%BC%E4%BD%88%E5%85%BC%E9%A0%90%E5%91%8A%E5%8A%A0%E5%83%B9-%E6%83%9F%E8%82%A1%E5%83%B9-050145743.html",
-          "ts": "2026-12-07",
-          "score": 1.0,
-          "provider": "exa"
-        },
-        {
-          "title": "【异动股】小米高开3%上半年收入飙75%爽报  12月07日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_88435.html",
-          "ts": "2026-12-07",
-          "score": -0.66,
-          "provider": "exa"
-        },
-        {
-          "title": "Weekly Recap: Shares fall and Xiaomi buys back 4 million shares — TradingView News",
-          "url": "https://www.tradingview.com/news/tradingview:c59c307adfbc2:0-weekly-recap-shares-fall-and-xiaomi-buys-back-4-million-shares/",
-          "ts": "2026-12-06",
-          "score": -0.92,
-          "provider": "exa"
-        },
-        {
-          "title": "Xiaomi Balances Insider Share Sale Against Buyback and Brussels Tariff Review",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/xiaomi-balances-insider-share-sale-against-buyback-and-brussels-tariff-review/70650917",
-          "ts": "2026-12-06",
+          "title": "Xiaomi's Profit Slump Meets a Buyback, a Flagship Launch and a Track Day for SU7 Ultra Owners",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/xiaomi-s-profit-slump-meets-a-buyback-a-flagship-launch-and-a-track-day-for-su7-ultra-owners/70657332",
+          "ts": "2026-12-08",
           "score": -0.54,
           "provider": "exa"
         },
         {
-          "title": "一周回顾 | 小米集团-W 累跌 10.1%，一致目标价高于现价｜长桥证券",
-          "url": "https://longbridge.com/zh-CN/news/307816319",
-          "ts": "2026-12-05",
-          "score": -0.66,
+          "title": "Xiaomi's Co-Founder Offloads 152 Million Shares as Memory Costs Cloud the Xiaomi 18 Launch",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/xiaomi-s-co-founder-offloads-152-million-shares-as-memory-costs-cloud-the-xiaomi-18-launch/70656540",
+          "ts": "2026-12-08",
+          "score": 0.96,
           "provider": "exa"
         },
         {
-          "title": "一週回顧 | 小米集團-W 累跌 10.1%，一致目標價高於現價｜長橋證券",
-          "url": "https://longbridge.com/zh-HK/news/307816319",
-          "ts": "2026-12-05",
-          "score": -0.66,
+          "title": "小米股价今日为何大涨？ 提供者 Investing.com",
+          "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3703859",
+          "ts": "2026-12-08",
+          "score": 1.0,
+          "provider": "exa"
+        },
+        {
+          "title": "小米集團－Ｗ股價今日大漲，背後原因為何？ 作者 Investing.com",
+          "url": "https://hk.investing.com/news/stock-market-news/article-93CH-1794726",
+          "ts": "2026-12-08",
+          "score": 1.0,
+          "provider": "exa"
+        },
+        {
+          "title": "Why is Xiaomi stock rallying today? By Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-xiaomi-stock-rallying-today-93CH-5072509",
+          "ts": "2026-12-08",
+          "score": 0.2,
+          "provider": "exa"
+        },
+        {
+          "title": "小米反弹 市前录大手成交 新机发布利好带动｜长桥证券",
+          "url": "https://longbridge.com/zh-CN/news/308015050",
+          "ts": "2026-12-08",
+          "score": 1.0,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is neutral (+0.07) across 59 posts and improving; sources agree (telegram +0.11). The model forecasts 24.11 for 2026-12-08 (-0.37%, 68% range 23.47–24.77), with support at 23.58 and resistance at 25.66. Position: FLAT (predicted move below noise).",
-        "key_risk": "A break of resistance would invalidate the setup.",
+        "thesis": "The crowd is bullish (+0.17) across 93 posts and improving; sources disagree (lihkg +0.00, telegram +0.19). The model forecasts 24.95 for 2026-12-09 (-0.04%, 68% range 24.25–25.67), with support at 23.58 and resistance at 28.90. Position: FLAT (predicted move below noise).",
+        "key_risk": "Attention is unusually high; spikes in chatter often mark short-term exhaustion.",
         "confidence": "low",
         "author": "template"
       }
@@ -812,33 +821,33 @@
       "name": "Meituan",
       "exchange": "HKEX",
       "currency": "HKD",
-      "price": 66.05000305175781,
-      "price_date": "2026-12-07",
-      "ret_1d": 0.032310537216983626,
-      "ret_5d": -0.04441884687956321,
-      "mentions": 83,
+      "price": 67.8,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.02615011777426446,
+      "ret_5d": 0.02463728131843279,
+      "mentions": 85,
       "mentions_by_source": {
-        "telegram": 83
+        "telegram": 85
       },
       "sent_by_source": {
-        "telegram": -0.07747032900937162
+        "telegram": -0.07617791663938527
       },
-      "engagement": 167.7054845161395,
-      "sentiment_social": -0.07747032900937162,
-      "sentiment_news": 0.2180498925480583,
-      "sentiment_score": -0.003590273620014142,
+      "engagement": 168.4686342360056,
+      "sentiment_social": -0.07617791663938527,
+      "sentiment_news": 0.06894487344920042,
+      "sentiment_score": -0.03989721911723884,
       "sentiment_label": "Neutral",
-      "sentiment_momentum": -0.010705612412545501,
-      "after_close_posts": 11,
-      "after_close_sentiment": 0.08763887091598337,
+      "sentiment_momentum": 0.2964983874236335,
+      "after_close_posts": 23,
+      "after_close_sentiment": 0.03801599546864207,
       "news_count": 24,
-      "mention_z": 1.4748924105481962,
-      "pred_session": "2026-12-08",
-      "pred_close": 65.86207868677482,
-      "pred_ret": -0.0028492385176484675,
-      "pred_ret_price_only": -0.0006637794921896998,
-      "pred_low_68": 63.341647113437695,
-      "pred_high_68": 68.48280091571328,
+      "mention_z": 0.43810278393932095,
+      "pred_session": "2026-12-09",
+      "pred_close": 67.69663003820025,
+      "pred_ret": -0.0015257941370907834,
+      "pred_ret_price_only": -0.002510828598609024,
+      "pred_low_68": 65.17618154438195,
+      "pred_high_68": 70.31454758374055,
       "direction": "Flat",
       "position": "FLAT",
       "reason": "predicted move below noise",
@@ -847,59 +856,64 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 66.05000305175781,
-        "atr": 3.52500125340053,
+        "price": 67.8,
+        "atr": 3.464287076677595,
         "pivots": {
-          "P": 65.56666819254558,
-          "R1": 67.88333638509116,
-          "S1": 63.73333485921225,
-          "R2": 69.71666971842448,
-          "S2": 61.41666666666667
+          "P": 67.25,
+          "R1": 68.65,
+          "S1": 66.4,
+          "R2": 69.5,
+          "S2": 65.0
         },
         "poc": 77.36979166666667,
         "support": 61.04999923706055,
         "support_touches": 1,
-        "resistance": 69.18333435058594,
-        "resistance_touches": 3,
+        "resistance": 73.58571406773159,
+        "resistance_touches": 7,
         "swing_levels": [
           {
-            "price": 81.92413751010237,
-            "touches": 29,
-            "strength": 30.854748603351954
+            "price": 84.99285670689174,
+            "touches": 21,
+            "strength": 22.75418994413408
+          },
+          {
+            "price": 73.58571406773159,
+            "touches": 7,
+            "strength": 8.843575418994414
           },
           {
             "price": 69.18333435058594,
             "touches": 3,
-            "strength": 4.94413407821229
+            "strength": 4.932960893854749
           },
           {
             "price": 95.57499694824219,
             "touches": 2,
-            "strength": 3.083798882681564
+            "strength": 3.072625698324022
           },
           {
             "price": 61.04999923706055,
             "touches": 1,
-            "strength": 2.910614525139665
+            "strength": 2.899441340782123
           },
           {
             "price": 63.650001525878906,
             "touches": 1,
-            "strength": 1.7374301675977653
+            "strength": 1.7262569832402235
           }
         ],
         "crowd_levels": [
           {
             "price": 64.0,
-            "mentions": 7
+            "mentions": 8
           },
           {
             "price": 65.0,
             "mentions": 6
           },
           {
-            "price": 56.0,
-            "mentions": 5
+            "price": 52.0,
+            "mentions": 6
           }
         ]
       },
@@ -908,27 +922,27 @@
         "bull": [
           {
             "source": "telegram",
-            "ts": "2026-12-06 15:01",
-            "score": 0.38,
-            "text": "国内新闻 1. 我国为重复使用火箭设立标准体系。 2. 国家航天局发布首批商业航天公共试验与中试验证平台目录。 3. 中国证监会：已将加强对上市公司分红监管、加强对上市公司收购的监管等工作纳入专项行动。 国际新闻 1. 日本央行拟年内第三次加息，利率将升至1.5%。 2. 美国参议院民主党领袖舒默决定不寻求2028年连",
-            "url": "https://t.me/jin10data/1507077",
-            "w": 4.2
+            "ts": "2026-12-08 05:19",
+            "score": 0.83,
+            "text": "【报道称英伟达有望9日提交季度报告，软银股价走高】金十数据12月8日讯，软银集团股价午后涨幅扩大，一度上涨7.25%，报3354日元。受美股纳斯达克100指数期货及英伟达盘前走强提振，日本人工智能和半导体板块普遍上涨，东京电子、激光技术和国际电气等个股同步走高。美国媒体Semafor报道称，多名知情人士预计，英伟达有望",
+            "url": "https://t.me/jin10data/1508651",
+            "w": 3.4
           },
           {
             "source": "telegram",
-            "ts": "2026-12-05 09:33",
-            "score": 0.38,
-            "text": "【台积电魏哲家：晶圆产能已无额外分配空间，设备交付不足制约扩产】金十数据12月5日讯，当地时间12月4日，台积电(TSM.N)董事长兼CEO魏哲家在美国亚利桑那州晶圆厂扩建活动上表示，目前公司已没有额外晶圆产能可供分配。随着客户需求持续增长，半导体制造设备供应商交付不足，正成为制约台积电进一步扩产的因素。魏哲家在讲话中",
-            "url": "https://t.me/jin10data/1506747",
-            "w": 3.6
+            "ts": "2026-12-08 13:53",
+            "score": 0.66,
+            "text": "【美国退休金投资迎来重大松绑 黑石、阿波罗打开新增长空间】金十数据12月8日讯，黑石集团和阿波罗全球管理等另类资产管理公司正获得更多进入美国401退休储蓄计划的机会。特朗普政府此举也为该行业持续多年的游说努力画上阶段性句号。美国劳工部将于周二公布最终监管规则，旨在降低雇主因在员工退休计划中纳入私人信贷、加密货币或数据中",
+            "url": "https://t.me/jin10data/1509183",
+            "w": 3.4
           },
           {
             "source": "telegram",
-            "ts": "2026-12-07 02:04",
-            "score": 0.92,
-            "text": "【OpenAI增长放缓引发担忧 软银信用风险创17年新高】随着OpenAI营收增长放缓，市场对日本科技投资巨头软银集团能否收回其在人工智能领域的巨额投资产生新的担忧，推动软银信用风险升至2009年以来最高水平。数据显示，截至12月5日上午，软银五年期债务违约保险成本（即信用违约互换利差）已升至约585个基点，为2009",
-            "url": "https://t.me/jin10data/1507276",
-            "w": 3.6
+            "ts": "2026-12-07 06:20",
+            "score": 0.83,
+            "text": "港股明星科网股午后拉升，携程集团(09961.HK)、美团(03690.HK)双双涨超5%，百度(09888.HK)、哔哩哔哩(09626.HK)、腾讯控股(00700.HK)、阿里巴巴(09988.HK)等个股跟涨。",
+            "url": "https://t.me/jin10data/1507445",
+            "w": 3.3
           }
         ],
         "bear": [
@@ -950,60 +964,60 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-07 14:45",
+            "ts": "2026-12-08 19:08",
             "score": -0.38,
-            "text": "瑞银集团：将英伟达(NVDA.O)目标价从220美元下调至170美元。",
-            "url": "https://t.me/jin10data/1508049",
-            "w": 3.4
+            "text": "【特朗普将赴佛州海湖庄园度过假期 停留23天创纪录】金十数据12月9日讯，据《华尔街日报》报道，特朗普政府官员透露，美国总统特朗普将于当地时间本周六离开白宫，前往佛罗里达州海湖庄园，预计明年1月初才返回华盛顿。此次行程长达23天，将创下特朗普总统任内在该州连续停留时间最长的纪录。特朗普将于下周初在迈阿密地区主持为期两天",
+            "url": "https://t.me/jin10data/1509402",
+            "w": 3.5
           }
         ]
       },
       "news": [
         {
-          "title": "《異動股》美團升4%騰訊升2%，政治局會議重申穩市兼促資本市場發展 - 股票 財經新聞 - etnet 經濟通|香港新聞財經資訊和生活平台",
-          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?code=3690&newsid=20261207329&page=1&section=related",
-          "ts": "2026-12-07",
+          "title": "Meituan stock: UBS keeps Buy rating, sets HK$128 target",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/meituan-stock-ubs-keeps-buy-rating-sets-hk-128-target/70656683",
+          "ts": "2026-12-08",
+          "score": 0.76,
+          "provider": "exa"
+        },
+        {
+          "title": "美团-W现500万股大手卖出 涉资3.39亿港元 - 观点网",
+          "url": "https://www.guandian.cn/m/show/639274",
+          "ts": "2026-12-08",
+          "score": -0.66,
+          "provider": "exa"
+        },
+        {
+          "title": "科指隨大市升0.8%，科技股個別走騰訊升3%、寧德時代挫6% - 股票 財經新聞 - etnet 經濟通|香港新聞財經資訊和生活平台",
+          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?code=3690&newsid=20261208324&page=1&section=related",
+          "ts": "2026-12-08",
           "score": 1.0,
           "provider": "exa"
         },
         {
-          "title": "《異動股》美團等3家公司下午2:14異動 - 股票 財經新聞 - etnet 經濟通|香港新聞財經資訊和生活平台",
-          "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?amp%3Bpage=1&code=83690&newsid=20261207179&section=related",
+          "title": "2027 High Conviction: Meituan (3690 HK) Is Back",
+          "url": "https://www.smartkarma.com/insights/2027-high-conviction-meituan-3690-hk-is-back",
           "ts": "2026-12-07",
-          "score": 0.66,
+          "score": 0.54,
           "provider": "exa"
         },
         {
-          "title": "一周回顾 | 美团-W 累跌 7.39%，一致目标价高于现价｜长桥证券",
-          "url": "https://longbridge.com/zh-CN/news/307818048",
-          "ts": "2026-12-05",
-          "score": -0.98,
+          "title": "信誠證券 > 研究分析 > 新股簡介",
+          "url": "https://www.pru.hk/Analysis?articleId=32458",
+          "ts": "2026-12-07",
+          "score": -0.96,
           "provider": "exa"
         },
         {
-          "title": "Meituan stock: Guosen keeps Outperform rating on recovery outlook",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/meituan-stock-guosen-keeps-outperform-rating-on-recovery-outlook/70629647",
-          "ts": "2026-12-04",
-          "score": 0.66,
-          "provider": "exa"
-        },
-        {
-          "title": "UBS Maintains Buy Rating on Meituan at 126 HKD, Predicts New Business Losses to Narrow to RMB 8B in 2027 | Gate News",
-          "url": "https://www.gate.com/news/detail/ubs-maintains-buy-rating-on-meituan-at-126-hkd-predicts-new-business-losses-26040572",
-          "ts": "2026-12-04",
-          "score": -0.54,
-          "provider": "exa"
-        },
-        {
-          "title": "MEITUAN | Luckin Coffee deal adds extra shot to comeback",
-          "url": "https://www.stockopedia.com/share-prices/meituan-PNK:MPNGY/news/luckin-coffee-deal-adds-extra-shot-to-comeback-019e6a14-2dcc-70fb-ab10-6168ed475fd9/",
-          "ts": "2026-12-03",
-          "score": 0.0,
+          "title": "信誠證券 > 研究分析 > 新股簡介",
+          "url": "https://pru.hk/Analysis?articleId=32686",
+          "ts": "2026-12-07",
+          "score": -0.96,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is neutral (-0.00) across 83 posts; sources agree (telegram -0.08). The model forecasts 65.86 for 2026-12-08 (-0.28%, 68% range 63.34–68.48), with support at 61.05 and resistance at 69.18. Position: FLAT (predicted move below noise).",
+        "thesis": "The crowd is neutral (-0.04) across 85 posts and improving; sources agree (telegram -0.08). The model forecasts 67.70 for 2026-12-09 (-0.15%, 68% range 65.18–70.31), with support at 61.05 and resistance at 73.59. Position: FLAT (predicted move below noise).",
         "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
@@ -1014,35 +1028,35 @@
       "name": "BYD Company",
       "exchange": "HKEX",
       "currency": "HKD",
-      "price": 56.45000076293945,
-      "price_date": "2026-12-07",
-      "ret_1d": 0.03057793541437448,
-      "ret_5d": -0.05430024435832426,
-      "mentions": 71,
+      "price": 55.0,
+      "price_date": "2026-12-08",
+      "ret_1d": -0.026022118878513467,
+      "ret_5d": -0.08534334536270372,
+      "mentions": 77,
       "mentions_by_source": {
         "lihkg": 21,
-        "telegram": 50
+        "telegram": 56
       },
       "sent_by_source": {
         "lihkg": 0.0,
-        "telegram": -0.13603776931721806
+        "telegram": -0.13153181072518122
       },
-      "engagement": 162.60234773747206,
-      "sentiment_social": -0.10455542904420968,
-      "sentiment_news": -0.07417413172551975,
-      "sentiment_score": -0.0969601047145372,
+      "engagement": 171.64158753477355,
+      "sentiment_social": -0.1026953075746057,
+      "sentiment_news": -0.262913142293267,
+      "sentiment_score": -0.14274976625427102,
       "sentiment_label": "Bearish",
-      "sentiment_momentum": 0.11066648306997375,
-      "after_close_posts": 1,
-      "after_close_sentiment": 0.0,
+      "sentiment_momentum": 0.22382848726125001,
+      "after_close_posts": 3,
+      "after_close_sentiment": 0.4045345230891267,
       "news_count": 23,
-      "mention_z": 0.864947593795572,
-      "pred_session": "2026-12-08",
-      "pred_close": 56.20571873129751,
-      "pred_ret": -0.0043367956035564115,
-      "pred_ret_price_only": -0.0010772706566141142,
-      "pred_low_68": 54.42072759014382,
-      "pred_high_68": 58.0492572957417,
+      "mention_z": -0.23059733946448835,
+      "pred_session": "2026-12-09",
+      "pred_close": 54.8164648719065,
+      "pred_ret": -0.003342582538818441,
+      "pred_ret_price_only": -0.0011076404677617586,
+      "pred_low_68": 53.05164506915325,
+      "pred_high_68": 56.63999329589344,
       "direction": "Down",
       "position": "FLAT",
       "reason": "predicted move below noise",
@@ -1051,17 +1065,17 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 56.45000076293945,
-        "atr": 2.6214280809674944,
+        "price": 55.0,
+        "atr": 2.6607139587402346,
         "pivots": {
-          "P": 56.166666666666664,
-          "R1": 57.83333333333333,
-          "S1": 54.78333409627278,
-          "R2": 59.21666590372721,
-          "S2": 53.11666742960612
+          "P": 55.199999999999996,
+          "R1": 56.099999999999994,
+          "S1": 54.099999999999994,
+          "R2": 57.199999999999996,
+          "S2": 53.199999999999996
         },
         "poc": 58.613124767939254,
-        "support": 54.78333409627278,
+        "support": 54.099999999999994,
         "support_touches": 0,
         "resistance": 60.0,
         "resistance_touches": 1,
@@ -1069,45 +1083,49 @@
           {
             "price": 88.16666666666667,
             "touches": 6,
-            "strength": 7.11731843575419
+            "strength": 7.106145251396648
           },
           {
             "price": 77.5625,
             "touches": 4,
-            "strength": 5.754189944134078
+            "strength": 5.743016759776536
           },
           {
             "price": 71.98749923706055,
             "touches": 4,
-            "strength": 5.675977653631285
+            "strength": 5.664804469273743
           },
           {
             "price": 67.04999923706055,
             "touches": 2,
-            "strength": 3.7094972067039107
+            "strength": 3.6983240223463687
           },
           {
             "price": 81.7249984741211,
             "touches": 2,
-            "strength": 3.4189944134078214
+            "strength": 3.4078212290502794
           },
           {
             "price": 108.8000005086263,
             "touches": 3,
-            "strength": 3.3128491620111733
+            "strength": 3.3016759776536313
           },
           {
             "price": 94.82500076293945,
             "touches": 2,
-            "strength": 3.195530726256983
+            "strength": 3.184357541899441
           },
           {
             "price": 96.9000015258789,
             "touches": 2,
-            "strength": 3.016759776536313
+            "strength": 3.005586592178771
           }
         ],
         "crowd_levels": [
+          {
+            "price": 55.0,
+            "mentions": 4
+          },
           {
             "price": 56.0,
             "mentions": 4
@@ -1115,10 +1133,6 @@
           {
             "price": 50.0,
             "mentions": 4
-          },
-          {
-            "price": 54.0,
-            "mentions": 3
           }
         ]
       },
@@ -1179,50 +1193,50 @@
       },
       "news": [
         {
-          "title": "【异动股】内地客车股急插比亚迪H股亦挫6%爽报  12月07日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_19981.html",
-          "ts": "2026-12-07",
-          "score": -0.92,
+          "title": "BYD's French Factory Talks and a Brazilian Battery Bet Can't Shake a Sell Rating",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/byd-s-french-factory-talks-and-a-brazilian-battery-bet-can-t-shake-a-sell-rating/70658328",
+          "ts": "2026-12-08",
+          "score": -0.99,
           "provider": "exa"
         },
         {
-          "title": "【异动股】比亚迪升逾3%将进行大规模组织结构改革爽报  12月07日最新消息_YesDaily.com!",
+          "title": "《異動股》比亞迪蔚來齊跌近 4%，歐盟據報將針對中國供應鏈祭出貿易限制｜長橋證券",
+          "url": "https://longbridge.com/zh-HK/news/308012076",
+          "ts": "2026-12-08",
+          "score": -0.99,
+          "provider": "exa"
+        },
+        {
+          "title": "【异动板块】汽车股获利盘涌现长汽插逾6%爽报  12月08日最新消息_YesDaily.com!",
+          "url": "https://www.yesdaily.com/xinwen_94716.html",
+          "ts": "2026-12-08",
+          "score": 0.0,
+          "provider": "exa"
+        },
+        {
+          "title": "【异动股】比亚迪升逾3%将进行大规模组织结构改革爽报  12月08日最新消息_YesDaily.com!",
           "url": "https://www.yesdaily.com/xinwen_19280.html",
-          "ts": "2026-12-07",
+          "ts": "2026-12-08",
           "score": 0.99,
           "provider": "exa"
         },
         {
-          "title": "比亚迪涨逾5%摩通升目标价逾两成爽报  12月07日最新消息_YesDaily.com!",
+          "title": "比亚迪涨逾5%摩通升目标价逾两成爽报  12月08日最新消息_YesDaily.com!",
           "url": "https://www.yesdaily.com/xinwen_66227.html",
-          "ts": "2026-12-07",
+          "ts": "2026-12-08",
           "score": 1.0,
           "provider": "exa"
         },
         {
-          "title": "比亚迪升幅急扩至16%摩通上望百元爽报  12月07日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_61606.html",
-          "ts": "2026-12-07",
-          "score": 1.0,
-          "provider": "exa"
-        },
-        {
-          "title": "【异动股】比亚迪低开4%预告首三季或少赚54%爽报  12月07日最新消息_YesDaily.com!",
-          "url": "https://www.yesdaily.com/xinwen_89763.html",
-          "ts": "2026-12-07",
-          "score": 0.38,
-          "provider": "exa"
-        },
-        {
-          "title": "一周回顾 | 比亚迪股份-R 累跌 7.82%，一致目标价高于现价｜长桥证券",
-          "url": "https://longbridge.com/zh-CN/news/307819021",
-          "ts": "2026-12-05",
-          "score": -0.92,
+          "title": "【异动股】唐系车款需求劲比亚迪扬4.4%国企最叻爽报  12月08日最新消息_YesDaily.com!",
+          "url": "https://www.yesdaily.com/xinwen_87754.html",
+          "ts": "2026-12-08",
+          "score": 0.96,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is bearish (-0.10) across 71 posts and improving; sources disagree (lihkg +0.00, telegram -0.14). The model forecasts 56.21 for 2026-12-08 (-0.43%, 68% range 54.42–58.05), with support at 54.78 and resistance at 60.00. Position: FLAT (predicted move below noise).",
+        "thesis": "The crowd is bearish (-0.14) across 77 posts and improving; sources disagree (lihkg +0.00, telegram -0.13). The model forecasts 54.82 for 2026-12-09 (-0.33%, 68% range 53.05–56.64), with support at 54.10 and resistance at 60.00. Position: FLAT (predicted move below noise).",
         "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
@@ -1233,35 +1247,35 @@
       "name": "Samsung Electronics",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 185500.0,
-      "price_date": "2026-12-07",
-      "ret_1d": -0.017633371663910324,
-      "ret_5d": -0.032876768004108214,
-      "mentions": 24420,
+      "price": 187000.0,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.008053734807097257,
+      "ret_5d": -0.032617304923830304,
+      "mentions": 25344,
       "mentions_by_source": {
-        "naver": 24372,
-        "telegram": 48
+        "naver": 25295,
+        "telegram": 49
       },
       "sent_by_source": {
-        "naver": -0.03210305964034926,
-        "telegram": 0.3357525098706934
+        "naver": -0.03175181552640141,
+        "telegram": 0.33109514564275677
       },
-      "engagement": 63781.68442942137,
-      "sentiment_social": -0.030142227373406532,
-      "sentiment_news": 0.43261652229266784,
-      "sentiment_score": 0.08554746004311206,
-      "sentiment_label": "Bullish",
-      "sentiment_momentum": -0.018331484747421932,
-      "after_close_posts": 1671,
-      "after_close_sentiment": -0.08631470558620441,
+      "engagement": 65442.37300123468,
+      "sentiment_social": -0.029824052614511716,
+      "sentiment_news": 0.1999442306637318,
+      "sentiment_score": 0.02761801820504916,
+      "sentiment_label": "Neutral",
+      "sentiment_momentum": -0.04975040898581908,
+      "after_close_posts": 774,
+      "after_close_sentiment": -0.03156016357903794,
       "news_count": 24,
-      "mention_z": 1.5141204607009038,
-      "pred_session": "2026-12-08",
-      "pred_close": 185218.9201238188,
-      "pred_ret": -0.0015164045576570684,
-      "pred_ret_price_only": 0.0008251271338116746,
-      "pred_low_68": 175410.70140722493,
-      "pred_high_68": 195575.57262250676,
+      "mention_z": -0.2708147413454625,
+      "pred_session": "2026-12-09",
+      "pred_close": 186202.65065247225,
+      "pred_ret": -0.004273016600203578,
+      "pred_ret_price_only": -0.003060855003926742,
+      "pred_low_68": 177087.14642740603,
+      "pred_high_68": 195787.37254213763,
       "direction": "Flat",
       "position": "FLAT",
       "reason": "predicted move below noise",
@@ -1270,14 +1284,14 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 185500.0,
-        "atr": 12110.714285714286,
+        "price": 187000.0,
+        "atr": 11421.42857142857,
         "pivots": {
-          "P": 187433.33333333334,
-          "R1": 191766.6666666667,
-          "S1": 181166.6666666667,
-          "R2": 198033.33333333334,
-          "S2": 176833.33333333334
+          "P": 186500.0,
+          "R1": 187500.0,
+          "S1": 186000.0,
+          "R2": 188000.0,
+          "S2": 185000.0
         },
         "poc": 210396.25,
         "support": 168000.0,
@@ -1288,62 +1302,60 @@
           {
             "price": 283333.3333333333,
             "touches": 9,
-            "strength": 10.53072625698324
+            "strength": 10.519553072625698
           },
           {
             "price": 244916.66666666666,
             "touches": 6,
-            "strength": 7.698324022346369
+            "strength": 7.687150837988827
           },
           {
             "price": 202066.66666666666,
             "touches": 3,
-            "strength": 4.653631284916202
+            "strength": 4.64245810055866
           },
           {
             "price": 228333.33333333334,
             "touches": 3,
-            "strength": 4.631284916201118
+            "strength": 4.620111731843576
           },
           {
             "price": 264500.0,
             "touches": 3,
-            "strength": 4.4972067039106145
+            "strength": 4.4860335195530725
           },
           {
             "price": 168000.0,
             "touches": 2,
-            "strength": 3.932960893854749
+            "strength": 3.921787709497207
           },
           {
             "price": 215250.0,
             "touches": 2,
-            "strength": 3.82122905027933
+            "strength": 3.810055865921788
           },
           {
             "price": 179200.0,
             "touches": 1,
-            "strength": 2.76536312849162
+            "strength": 2.7541899441340782
           }
         ],
         "crowd_levels": [
           {
             "price": 200000.0,
-            "mentions": 947
+            "mentions": 938
           },
           {
             "price": 190000.0,
-            "mentions": 228
+            "mentions": 252
           },
           {
-            "price": 210000.0,
-            "mentions": 214
+            "price": 170000.0,
+            "mentions": 216
           }
         ]
       },
-      "flags": [
-        "buzz spike"
-      ],
+      "flags": [],
       "top_posts": {
         "bull": [
           {
@@ -1378,7 +1390,7 @@
             "score": -0.38,
             "text": "삼성전자, 4분기에도 D램 가격 20% 올렸다…AI 인프라 투자 수요 견조 삼성전자가 4분기 D램 가격을 전 분기 대비 20% 올렸다. 지난 분기에 이어 또 한 차례 가격 인상으로, 인공지능(AI) 인프라 최대 병목으로 꼽히는 메모리 공급 부족이 여전한 것으로 확인됐다. 일부 AI 성장",
             "url": "https://t.me/bornlupin/21471",
-            "w": 8.8
+            "w": 9.0
           },
           {
             "source": "naver",
@@ -1400,6 +1412,27 @@
       },
       "news": [
         {
+          "title": "Samsung Stocks Rise 0.81% After Raising Fourth-Quarter DRAM Contract Prices 20%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-rise-0-81-191145806.html",
+          "ts": "2026-12-08",
+          "score": 0.96,
+          "provider": "exa"
+        },
+        {
+          "title": "Bernstein cuts Samsung Electronics stock target to 230,000 won",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/bernstein-cuts-samsung-electronics-stock-target-to-230-000-won/70656846",
+          "ts": "2026-12-08",
+          "score": -0.54,
+          "provider": "exa"
+        },
+        {
+          "title": "삼성전자 모덱서스 인수 보도, 시총 2배 150억 달러로 냉각 회사를 사는 이유… 삼성전자 주가에는 무엇이 남나",
+          "url": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261208155509493nu",
+          "ts": "2026-12-08",
+          "score": 0.38,
+          "provider": "exa"
+        },
+        {
           "title": "Even Perennially Optimistic Nomura Cuts Samsung Electronics Target to 590,000 Won - MK",
           "url": "https://www.mk.co.kr/en/stock/12228364",
           "ts": "2026-12-07",
@@ -1414,37 +1447,16 @@
           "provider": "exa"
         },
         {
-          "title": "FOMC·브로드컴 실적, 반도체 주가 가른다 - 매일경제",
-          "url": "https://www.mk.co.kr/news/stock/12228123",
-          "ts": "2026-12-07",
-          "score": -0.98,
-          "provider": "exa"
-        },
-        {
-          "title": "SamsungElectronics Responds to Rumors of Acquisition of U.S. Data Center Cooling Company: “Nothing Has Been Finalized” - EDAILY",
-          "url": "https://en.edaily.co.kr/news/eda202612075550/",
+          "title": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
+          "url": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html",
           "ts": "2026-12-07",
           "score": 0.2,
-          "provider": "exa"
-        },
-        {
-          "title": "[특징주] AI 투심 불안에 삼전닉스, 각각 1%대 하락…2거래일 연속↓(종합) | 연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207032451008",
-          "ts": "2026-12-07",
-          "score": -1.0,
-          "provider": "exa"
-        },
-        {
-          "title": "Samsung expects foundry losses to continue next year - CHOSUNBIZ",
-          "url": "https://biz.chosun.com/en/en-it/2026/12/07/J2SSQ34GDZELXMQT4AY6V5X7YU/",
-          "ts": "2026-12-07",
-          "score": -1.0,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is bullish (+0.09) across 24,420 posts; sources disagree (naver -0.03, telegram +0.34). The model forecasts 185,219 for 2026-12-08 (-0.15%, 68% range 175,411–195,576), with support at 168,000 and resistance at 202,067. Position: FLAT (predicted move below noise).",
-        "key_risk": "Attention is unusually high; spikes in chatter often mark short-term exhaustion.",
+        "thesis": "The crowd is neutral (+0.03) across 25,344 posts; sources disagree (naver -0.03, telegram +0.33). The model forecasts 186,203 for 2026-12-09 (-0.43%, 68% range 177,087–195,787), with support at 168,000 and resistance at 202,067. Position: FLAT (predicted move below noise).",
+        "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
       }
@@ -1454,35 +1466,35 @@
       "name": "SK hynix",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 1234000.0,
-      "price_date": "2026-12-07",
-      "ret_1d": -0.015279750430735817,
-      "ret_5d": -0.002428167927154945,
-      "mentions": 24538,
+      "price": 1270000.0,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.02875597498730542,
+      "ret_5d": 0.007905179507114113,
+      "mentions": 25718,
       "mentions_by_source": {
-        "naver": 24496,
-        "telegram": 42
+        "naver": 25675,
+        "telegram": 43
       },
       "sent_by_source": {
-        "naver": -0.007118592076740808,
-        "telegram": 0.27949364376799263
+        "naver": -0.004209012804120808,
+        "telegram": 0.2773565747036307
       },
-      "engagement": 68369.40052553457,
-      "sentiment_social": -0.005902180707161256,
-      "sentiment_news": 0.6754428642980287,
-      "sentiment_score": 0.16443408054413622,
+      "engagement": 70906.8363054363,
+      "sentiment_social": -0.0030462642582747483,
+      "sentiment_news": 0.42278559814696354,
+      "sentiment_score": 0.10341170134303482,
       "sentiment_label": "Bullish",
-      "sentiment_momentum": -0.057714395735984525,
-      "after_close_posts": 1589,
-      "after_close_sentiment": -0.13743099806931788,
+      "sentiment_momentum": -0.08816612177947117,
+      "after_close_posts": 816,
+      "after_close_sentiment": -0.0032042701787880633,
       "news_count": 24,
-      "mention_z": 1.6278482163790684,
-      "pred_session": "2026-12-08",
-      "pred_close": 1232697.9656626603,
-      "pred_ret": -0.001055690219385471,
-      "pred_ret_price_only": 0.0011683746657217705,
-      "pred_low_68": 1155238.2241980375,
-      "pred_high_68": 1315351.4510859645,
+      "mention_z": -0.4676279665888625,
+      "pred_session": "2026-12-09",
+      "pred_close": 1265524.358803513,
+      "pred_ret": -0.003530351289597741,
+      "pred_ret_price_only": -0.002318920764420979,
+      "pred_low_68": 1188701.4514951536,
+      "pred_high_68": 1347312.145291489,
       "direction": "Flat",
       "position": "FLAT",
       "reason": "predicted move below noise",
@@ -1491,14 +1503,14 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 1234000.0,
-        "atr": 96928.57142857143,
+        "price": 1270000.0,
+        "atr": 94142.85714285714,
         "pivots": {
-          "P": 1242000.0,
-          "R1": 1277000.0,
-          "S1": 1199000.0,
-          "R2": 1320000.0,
-          "S2": 1164000.0
+          "P": 1258000.0,
+          "R1": 1282000.0,
+          "S1": 1246000.0,
+          "R2": 1294000.0,
+          "S2": 1222000.0
         },
         "poc": 1286412.5,
         "support": 1060200.0,
@@ -1509,42 +1521,42 @@
           {
             "price": 1726125.0,
             "touches": 8,
-            "strength": 9.474860335195531
+            "strength": 9.46368715083799
           },
           {
             "price": 1060200.0,
             "touches": 5,
-            "strength": 6.932960893854749
+            "strength": 6.921787709497207
           },
           {
             "price": 1883750.0,
             "touches": 4,
-            "strength": 5.5083798882681565
+            "strength": 5.4972067039106145
           },
           {
             "price": 1209666.6666666667,
             "touches": 3,
-            "strength": 4.899441340782123
+            "strength": 4.888268156424581
           },
           {
             "price": 1339666.6666666667,
             "touches": 3,
-            "strength": 4.82122905027933
+            "strength": 4.810055865921788
           },
           {
             "price": 1567333.3333333333,
             "touches": 3,
-            "strength": 4.698324022346369
+            "strength": 4.687150837988827
           },
           {
             "price": 2015333.3333333333,
             "touches": 3,
-            "strength": 3.9608938547486034
+            "strength": 3.9497206703910615
           },
           {
             "price": 2430000.0,
             "touches": 2,
-            "strength": 2.7486033519553073
+            "strength": 2.7374301675977653
           }
         ],
         "crowd_levels": [
@@ -1554,27 +1566,17 @@
           },
           {
             "price": 1200000.0,
-            "mentions": 236
+            "mentions": 241
           },
           {
             "price": 1300000.0,
-            "mentions": 198
+            "mentions": 209
           }
         ]
       },
-      "flags": [
-        "buzz spike"
-      ],
+      "flags": [],
       "top_posts": {
         "bull": [
-          {
-            "source": "telegram",
-            "ts": "2026-11-28 02:55",
-            "score": 1.0,
-            "text": "Situational Awareness 2026년 3분기 투자자 서한 (레오폴드 아셴브레너) – 메모리 관련 1. SK하이닉스 - 강화학습(RL) 시대의 엔비디아 SALP는 2025년 1월 첫 투자자 서한에서 “강화학습 시대의 엔비디아로 불릴 기업이 있으며, 우리의 최대 투자 종목이다”",
-            "url": "https://t.me/bornlupin/21326",
-            "w": 9.3
-          },
           {
             "source": "telegram",
             "ts": "2026-11-30 02:15",
@@ -1590,6 +1592,14 @@
             "text": "급등한 삼전닉스, 상위 1%는 추가 베팅…우선주까지 ‘폭풍 매수’ [주식 초고수는 지금] https://www.sedaily.com/article/20122774 프리미엄 컨버전스 미디어, 시그널(Signal) 투자의 바른 길을 함께 합니다! https://signal.sedaily.c",
             "url": "https://t.me/corevalue/47934",
             "w": 8.6
+          },
+          {
+            "source": "telegram",
+            "ts": "2026-12-07 00:22",
+            "score": 1.0,
+            "text": "미즈호(Mizuho) – 마이크론( $MU): HBM4 가격 상승에 따른 실적 상향 1. 11월 분기 실적은 컨센서스 부합, 2월 분기 가이던스는 큰 폭 상회 전망 11월 분기 예상 매출 621억 달러(+15% QoQ), EPS $38.37로 컨센서스에 부합할 전망 2월 분기 예상 매출",
+            "url": "https://t.me/bornlupin/21463",
+            "w": 8.2
           }
         ],
         "bear": [
@@ -1621,51 +1631,51 @@
       },
       "news": [
         {
-          "title": "SK hynix Stocks Fall 1.52% After Scrapping $45 Billion New York Plant",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-1-191537632.html",
-          "ts": "2026-12-07",
-          "score": 0.38,
+          "title": "SK Hynix Rises 2.9% as Brokerages Pull the Memory Downturn Forward and the Chipmaker Doubles Down on",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sk-hynix-rises-2-9-prozent-as-brokerages-pull-the-memory-downturn-forward-and-the-chipmaker-doubles/70658367",
+          "ts": "2026-12-08",
+          "score": -0.2,
           "provider": "exa"
         },
         {
-          "title": "SK Hynix Trims Buyback Ambitions to 100 Trillion Won as Nomura Cuts Target and 24GB Phone Memory Tak",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sk-hynix-trims-buyback-ambitions-to-100-trillion-won-as-nomura-cuts-target-and-24gb-phone-memory/70655042",
-          "ts": "2026-12-07",
-          "score": -0.89,
+          "title": "SK Hynix Reorganizes for 2027 as Bernstein and Nomura Trim Targets on Memory-Cycle Worries",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sk-hynix-reorganizes-for-2027-as-bernstein-and-nomura-trim-targets-on-memory-cycle-worries/70657434",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "SK하이닉스 3분기 영업이익 83조원…분기 사상 최고, 매출 104조원 돌파 · 華橋時報",
-          "url": "https://sinobridgetimes.com/art_1029_ecs-sk-hynix-q3-operating-profit-83-trillion.html",
-          "ts": "2026-12-07",
+          "title": "Bernstein Cuts SK Hynix Target on Memory Price Peak, Even as Chipmaker Places 18.4 Billion Won Equip",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/bernstein-cuts-sk-hynix-target-on-memory-price-peak-even-as-chipmaker-places-18-4-billion-won/70656588",
+          "ts": "2026-12-08",
+          "score": -0.2,
+          "provider": "exa"
+        },
+        {
+          "title": "[특징주] 삼전 0.8%, 하이닉스 2.9% 강세…3거래일만 상승 마감(종합) - 파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612081559088422",
+          "ts": "2026-12-08",
+          "score": 0.66,
+          "provider": "exa"
+        },
+        {
+          "title": "[특징주] 삼전 0.8%, 하이닉스 2.9% 강세…3거래일만 상승 마감(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208046251008",
+          "ts": "2026-12-08",
           "score": 1.0,
           "provider": "exa"
         },
         {
-          "title": "SK HYNIX | South Korea's SK Hynix to opt for Nasdaq for planned US listing, sources say",
-          "url": "https://www.stockopedia.com/share-prices/sk-hynix-KRX:000660/news/south-korea-apos-s-sk-hynix-to-opt-for-nasdaq-for-planned-us-listing-sources-say-019ebb99-7fb7-7464-8429-1febae156cc3/",
-          "ts": "2026-12-06",
-          "score": 0.76,
-          "provider": "exa"
-        },
-        {
-          "title": "SK HYNIX | Banks curb hedge fund bets on SK Hynix and Samsung, Bloomberg News reports",
-          "url": "https://www.stockopedia.com/share-prices/sk-hynix-KRX:000660/news/banks-curb-hedge-fund-bets-on-sk-hynix-and-samsung-bloomberg-news-reports-019eba6f-42c5-7622-8924-45e396d11858/",
-          "ts": "2026-12-06",
-          "score": 0.96,
-          "provider": "exa"
-        },
-        {
-          "title": "SK Hynix (KOSE:A000660) Stock May Be Undervalued On Buyback And US Factory Plan",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-121247525.html",
-          "ts": "2026-12-05",
-          "score": 0.89,
+          "title": "메모리값 정점 우려에도 삼전 0.5%↑ SK하닉 2.8%↑[핫스탁](종합) :: 공감언론 뉴시스 ::",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900594",
+          "ts": "2026-12-08",
+          "score": -0.98,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is bullish (+0.16) across 24,538 posts and deteriorating; sources disagree (naver -0.01, telegram +0.28). The model forecasts 1,232,698 for 2026-12-08 (-0.11%, 68% range 1,155,238–1,315,351), with support at 1,060,200 and resistance at 1,339,667. Position: FLAT (predicted move below noise).",
-        "key_risk": "Attention is unusually high; spikes in chatter often mark short-term exhaustion.",
+        "thesis": "The crowd is bullish (+0.10) across 25,718 posts and deteriorating; sources disagree (naver -0.00, telegram +0.28). The model forecasts 1,265,524 for 2026-12-09 (-0.35%, 68% range 1,188,701–1,347,312), with support at 1,060,200 and resistance at 1,339,667. Position: FLAT (predicted move below noise).",
+        "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
       }
@@ -1675,53 +1685,53 @@
       "name": "NAVER Corp",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 161300.0,
-      "price_date": "2026-12-07",
-      "ret_1d": -0.005564156550150301,
-      "ret_5d": -0.017819211887164954,
-      "mentions": 3939,
+      "price": 162900.0,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.009870530476836947,
+      "ret_5d": -0.010381772634969977,
+      "mentions": 4253,
       "mentions_by_source": {
-        "naver": 3886,
-        "telegram": 53
+        "naver": 4199,
+        "telegram": 54
       },
       "sent_by_source": {
-        "naver": -0.03166866749893931,
-        "telegram": 0.0073557364928219125
+        "naver": -0.02356266886251137,
+        "telegram": 0.0215561321341987
       },
-      "engagement": 11957.278421172665,
-      "sentiment_social": -0.030314778892522064,
-      "sentiment_news": 0.33248141139944454,
-      "sentiment_score": 0.06038426868046959,
+      "engagement": 12699.464136880928,
+      "sentiment_social": -0.022055729018862182,
+      "sentiment_news": 0.29169641313437317,
+      "sentiment_score": 0.05638230651944666,
       "sentiment_label": "Neutral",
-      "sentiment_momentum": -0.04953873020331809,
-      "after_close_posts": 176,
-      "after_close_sentiment": -0.07179413125818118,
-      "news_count": 18,
-      "mention_z": 0.8845349356371466,
-      "pred_session": "2026-12-08",
-      "pred_close": 160385.24001704316,
-      "pred_ret": -0.005687313776705182,
-      "pred_ret_price_only": -0.002674732422605371,
-      "pred_low_68": 156876.86232619054,
-      "pred_high_68": 163972.07869850434,
+      "sentiment_momentum": -0.029476049093425816,
+      "after_close_posts": 145,
+      "after_close_sentiment": -0.0006116450136977342,
+      "news_count": 20,
+      "mention_z": -0.9257281043583059,
+      "pred_session": "2026-12-09",
+      "pred_close": 161775.81464958246,
+      "pred_ret": -0.006924998982201278,
+      "pred_ret_price_only": -0.005180821225726008,
+      "pred_low_68": 158727.45260889348,
+      "pred_high_68": 164882.72050848554,
       "direction": "Down",
       "position": "SHORT",
       "reason": "model + crowd agree",
-      "entry": 161300.0,
-      "stop": 172717.85714285713,
+      "entry": 162900.0,
+      "stop": 172662.5,
       "target": 144900.0,
-      "rr": 1.4363465749139834,
+      "rr": 1.8437900128040974,
       "levels": {
-        "price": 161300.0,
-        "atr": 6871.428571428572,
+        "price": 162900.0,
+        "atr": 6650.0,
         "pivots": {
-          "P": 162566.66666666666,
-          "R1": 165733.3333333333,
-          "S1": 158133.3333333333,
-          "R2": 170166.66666666666,
-          "S2": 154966.66666666666
+          "P": 162366.66666666666,
+          "R1": 163433.3333333333,
+          "S1": 161833.3333333333,
+          "R2": 163966.66666666666,
+          "S2": 160766.66666666666
         },
-        "poc": 216169.1666666667,
+        "poc": 206427.5,
         "support": 144900.0,
         "support_touches": 1,
         "resistance": 171000.0,
@@ -1730,56 +1740,56 @@
           {
             "price": 191263.63636363635,
             "touches": 11,
-            "strength": 12.798882681564246
+            "strength": 12.787709497206704
           },
           {
             "price": 206875.0,
             "touches": 8,
-            "strength": 9.441340782122905
+            "strength": 9.430167597765363
           },
           {
             "price": 218785.7142857143,
             "touches": 7,
-            "strength": 8.329608938547485
+            "strength": 8.318435754189943
           },
           {
             "price": 232083.33333333334,
             "touches": 6,
-            "strength": 7.251396648044693
+            "strength": 7.240223463687151
           },
           {
             "price": 171000.0,
             "touches": 2,
-            "strength": 3.6648044692737427
+            "strength": 3.653631284916201
           },
           {
             "price": 144900.0,
             "touches": 1,
-            "strength": 2.888268156424581
+            "strength": 2.877094972067039
           },
           {
             "price": 166000.0,
             "touches": 1,
-            "strength": 2.7430167597765363
+            "strength": 2.7318435754189947
           },
           {
             "price": 265500.0,
             "touches": 1,
-            "strength": 1.6815642458100557
+            "strength": 1.670391061452514
           }
         ],
         "crowd_levels": [
           {
             "price": 200000.0,
-            "mentions": 59
-          },
-          {
-            "price": 160000.0,
-            "mentions": 50
+            "mentions": 58
           },
           {
             "price": 170000.0,
-            "mentions": 46
+            "mentions": 56
+          },
+          {
+            "price": 160000.0,
+            "mentions": 55
           }
         ]
       },
@@ -1796,18 +1806,18 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-04 06:40",
-            "score": 0.83,
-            "text": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://yeouidonews.com/ <12월 4일 보고서‧기사‧특징주> ▶️보고서 전기전자 : 악재보단 호재에 반응하기 시작(하나) https://cutt.ly/FyG",
-            "url": "https://t.me/YeouidoStory2/120682",
-            "w": 7.9
-          },
-          {
-            "source": "telegram",
             "ts": "2026-12-07 06:33",
             "score": 1.0,
             "text": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://yeouidonews.com/ <12월 7일 보고서‧기사‧특징주> ▶️보고서 아이엘: 중국 휴머노이드와 파트너십 다지기(키움) https://bbn.kiwoom.",
             "url": "https://t.me/YeouidoStory2/120742",
+            "w": 7.6
+          },
+          {
+            "source": "telegram",
+            "ts": "2026-12-08 06:51",
+            "score": 0.83,
+            "text": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://yeouidonews.com/ <12월 8일 보고서‧기사‧특징주> ▶️보고서 지주 : 주가누르기방지법 통과, 어떤 지주회사를 볼까?(키움) -PBR이 낮고 견조한",
+            "url": "https://t.me/YeouidoStory2/120783",
             "w": 7.4
           }
         ],
@@ -1830,60 +1840,60 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-03 12:23",
+            "ts": "2026-12-02 06:02",
             "score": -0.38,
-            "text": "개인 하락베팅 https://naver.me/5Ol3OwiK",
-            "url": "https://t.me/corevalue/47915",
+            "text": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고 메타의 인공지능(AI) 에이전트 서비스 '뮤즈'가 이르면 이달 한국에서 서비스를 시작한다. 몇몇 국내 기업과 서비스 제휴 등을 논의하고 있는 것으로 파악된다. 네이버와 카카오가 연내 AI 에이전트 서비스를 시작할 예정인",
+            "url": "https://t.me/bornlupin/21391",
             "w": 8.6
           }
         ]
       },
       "news": [
         {
-          "title": "Revenue rises, operating profit falls… Challenges for Choi Soo-yeon’s second term [Naver 2026 ①] < GLOBAL < 기사본문 - IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002722",
-          "ts": "2026-12-07",
-          "score": 0.96,
+          "title": "Nvidia Naver Stake Falls Below Purchase Price | Adalytica",
+          "url": "https://adalytica.com/news/nvidia-naver-stake-falls-below-purchase-price-ff1f12a0",
+          "ts": "2026-12-08",
+          "score": -0.76,
+          "provider": "exa"
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "url": "https://www.twig24.com/news/2026/12/08/20261208500240",
+          "ts": "2026-12-08",
+          "score": 0.38,
           "provider": "exa"
         },
         {
           "title": "Naver Q3 Operating Profit Down Over 20 Pc On AI Investments",
           "url": "https://coinsinsight.com/1111949866/Naver-Q3-Operating-Profit-Down-Over-20-Pc-On-AI-Investments",
+          "ts": "2026-12-08",
+          "score": -0.38,
+          "provider": "exa"
+        },
+        {
+          "title": "Google Leads in MAU, Naver in Time Spent… The AI Wave Is Even Shaking Up Pickle - EDAILY",
+          "url": "https://en.edaily.co.kr/news/eda202612075513/",
           "ts": "2026-12-07",
-          "score": 0.38,
+          "score": 0.76,
           "provider": "exa"
         },
         {
-          "title": "[리포트 브리핑]NAVER, 'AI 팩토리, 공급 경쟁력 확보에서 수익화 단계로' 목표가 230,000원 - 삼성증권",
-          "url": "https://newspim.com/news/view/20261207000069",
-          "ts": "2026-12-06",
-          "score": 0.83,
+          "title": "美 빅테크 \"양자내성암호 도입해야\"… 삼성SDS, 9%대 ↑ - 머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/07/2026120709085311452",
+          "ts": "2026-12-07",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "[Exclusive] Naver to End Enterprise AI Service NCLUE After Two Years as Restructuring Accelerates - First-Class Business Newspaper Financial News",
-          "url": "https://en.fnnews.com/news/202612052145043387",
-          "ts": "2026-12-06",
-          "score": -0.2,
-          "provider": "exa"
-        },
-        {
-          "title": "[기고] 국내 1위 포털···AIDC 서비스 개시 '주목'",
-          "url": "https://www.mdilbo.com/detail/tpl5sr/761153",
-          "ts": "2026-12-06",
-          "score": 0.38,
-          "provider": "exa"
-        },
-        {
-          "title": "Naver-Dunamu deal hangs in regulatory limbo - The Korea Herald",
-          "url": "https://www.koreaherald.com/article/10959397",
-          "ts": "2026-12-04",
-          "score": -0.54,
+          "title": "Revenue rises, operating profit falls… Challenges for Choi Soo-yeon’s second term [Naver 2026 ①] < GLOBAL < 기사본문 - IT조선",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002722",
+          "ts": "2026-12-07",
+          "score": 0.96,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is neutral (+0.06) across 3,939 posts; sources agree (naver -0.03, telegram +0.01). The model forecasts 160,385 for 2026-12-08 (-0.57%, 68% range 156,877–163,972), with support at 144,900 and resistance at 171,000. Position: SHORT with stop 172,718 and target 144,900 (R:R 1.44).",
+        "thesis": "The crowd is neutral (+0.06) across 4,253 posts; sources agree (naver -0.02, telegram +0.02). The model forecasts 161,776 for 2026-12-09 (-0.69%, 68% range 158,727–164,883), with support at 144,900 and resistance at 171,000. Position: SHORT with stop 172,662 and target 144,900 (R:R 1.84).",
         "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "medium",
         "author": "template"
@@ -1894,53 +1904,53 @@
       "name": "Kakao Corp",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 30850.0,
-      "price_date": "2026-12-07",
-      "ret_1d": 0.01305075619549001,
-      "ret_5d": -0.02085079548019131,
-      "mentions": 936,
+      "price": 31250.0,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.012882625831014849,
+      "ret_5d": 0.008032171697264445,
+      "mentions": 1017,
       "mentions_by_source": {
-        "naver": 934,
+        "naver": 1015,
         "telegram": 2
       },
       "sent_by_source": {
-        "naver": -0.0336739548363028,
-        "telegram": 0.26172239129110547
+        "naver": -0.040773624134749636,
+        "telegram": 0.2614597576606119
       },
-      "engagement": 2955.2494110491657,
-      "sentiment_social": -0.03207771007837798,
-      "sentiment_news": 0.004842359704514929,
-      "sentiment_score": -0.022847692632654754,
+      "engagement": 3224.2240207676746,
+      "sentiment_social": -0.03927589496167438,
+      "sentiment_news": -0.006931001603812085,
+      "sentiment_score": -0.031189671622208804,
       "sentiment_label": "Neutral",
-      "sentiment_momentum": 0.005524573507302906,
-      "after_close_posts": 26,
-      "after_close_sentiment": 0.06124727124853235,
-      "news_count": 22,
-      "mention_z": -1.6725086339731063,
-      "pred_session": "2026-12-08",
-      "pred_close": 30661.283737313515,
-      "pred_ret": -0.006136007682707212,
-      "pred_ret_price_only": -0.0005953093918166545,
-      "pred_low_68": 29854.62413001618,
-      "pred_high_68": 31489.738953867607,
+      "sentiment_momentum": 0.0011714242786443133,
+      "after_close_posts": 39,
+      "after_close_sentiment": -0.0780515443834382,
+      "news_count": 24,
+      "mention_z": -1.634049836476333,
+      "pred_session": "2026-12-09",
+      "pred_close": 31039.439598547822,
+      "pred_ret": -0.006760735200866414,
+      "pred_ret_price_only": -0.00360091077705102,
+      "pred_low_68": 30341.743801908335,
+      "pred_high_68": 31753.178620251314,
       "direction": "Down",
-      "position": "FLAT",
-      "reason": "predicted move below noise",
-      "entry": null,
-      "stop": null,
-      "target": null,
-      "rr": null,
+      "position": "SHORT",
+      "reason": "model + crowd agree",
+      "entry": 31250.0,
+      "stop": 33208.68506493507,
+      "target": 28350.0,
+      "rr": 1.4805851394471825,
       "levels": {
-        "price": 30850.0,
-        "atr": 1314.2857142857142,
+        "price": 31250.0,
+        "atr": 1289.2857142857142,
         "pivots": {
-          "P": 31083.333333333332,
-          "R1": 31466.666666666664,
-          "S1": 30466.666666666664,
-          "R2": 32083.333333333332,
-          "S2": 30083.333333333332
+          "P": 31116.666666666668,
+          "R1": 31383.333333333336,
+          "S1": 30983.333333333336,
+          "R2": 31516.666666666668,
+          "S2": 30716.666666666668
         },
-        "poc": 35882.5,
+        "poc": 36167.5,
         "support": 28350.0,
         "support_touches": 2,
         "resistance": 32886.36363636364,
@@ -1949,48 +1959,48 @@
           {
             "price": 32886.36363636364,
             "touches": 11,
-            "strength": 12.94413407821229
+            "strength": 12.932960893854748
           },
           {
             "price": 37107.142857142855,
             "touches": 7,
-            "strength": 8.329608938547485
+            "strength": 8.318435754189943
           },
           {
             "price": 34625.0,
             "touches": 4,
-            "strength": 5.452513966480447
+            "strength": 5.441340782122905
           },
           {
             "price": 28350.0,
             "touches": 2,
-            "strength": 3.888268156424581
+            "strength": 3.877094972067039
           },
           {
             "price": 30450.0,
             "touches": 2,
-            "strength": 3.6871508379888267
+            "strength": 3.6759776536312847
           },
           {
             "price": 48666.666666666664,
             "touches": 3,
-            "strength": 3.5698324022346366
+            "strength": 3.558659217877095
           },
           {
             "price": 46533.333333333336,
             "touches": 3,
-            "strength": 3.458100558659218
+            "strength": 3.446927374301676
           },
           {
             "price": 41450.0,
             "touches": 1,
-            "strength": 2.128491620111732
+            "strength": 2.11731843575419
           }
         ],
         "crowd_levels": [
           {
             "price": 30000.0,
-            "mentions": 20
+            "mentions": 23
           },
           {
             "price": 28000.0,
@@ -1998,7 +2008,7 @@
           },
           {
             "price": 31000.0,
-            "mentions": 8
+            "mentions": 10
           }
         ]
       },
@@ -2015,11 +2025,11 @@
           },
           {
             "source": "naver",
-            "ts": "2026-11-28 12:48",
+            "ts": "2026-12-07 05:21",
             "score": 0.66,
-            "text": "범수무죄확정 불확실제거 월욜불기둥",
+            "text": "개카오 주주들 호재 떴다 어차피 망한나라 한번 가보자. 재명이 탄핵시키고 청래로 가자 . 개카오 주주들은 이거 아니면 희망없다.",
             "url": "https://stock.naver.com/domestic/stock/035720/discussion",
-            "w": 4.8
+            "w": 4.5
           },
           {
             "source": "naver",
@@ -2037,7 +2047,7 @@
             "score": -0.38,
             "text": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고 메타의 인공지능(AI) 에이전트 서비스 '뮤즈'가 이르면 이달 한국에서 서비스를 시작한다. 몇몇 국내 기업과 서비스 제휴 등을 논의하고 있는 것으로 파악된다. 네이버와 카카오가 연내 AI 에이전트 서비스를 시작할 예정인",
             "url": "https://t.me/bornlupin/21391",
-            "w": 8.5
+            "w": 8.6
           },
           {
             "source": "naver",
@@ -2045,64 +2055,64 @@
             "score": -0.38,
             "text": "분할을 반대해야하는 이유(개인소견) 카카오X,AI 두가지로 나뉘는 내용은 주주분들 다 아실테니 본론만 이야기 하겠습니다 X는 경영권 방어하는 사람으로 치면 머리 활용수단이 됩니다 AI는 뱅크,페이 마찮가지로 팔다리 역활이 되겠죠 곧 분할이 된다면 기존 카카오에서는 AI지분을 많이 가질필",
             "url": "https://stock.naver.com/domestic/stock/035720/discussion",
-            "w": 5.4
+            "w": 5.5
           },
           {
             "source": "naver",
-            "ts": "2026-11-30 03:12",
-            "score": -0.38,
-            "text": "긴급: 재경위원회 /주가누르기 방지법 통과 1. 카카오 경영진은 김범수 3년9개월 족쇠 풀렷다 #주주들에게 신뢰와, 책임감을 회복 바랍니다 #12월중으로, 2차 ==&gt; 1500억 주식 취득 및 소각 바랍니다 # 속히 7만 갖다 놓으세요 @ 26.11.30. 재경위 : 주가 누르기 ",
+            "ts": "2026-12-08 08:23",
+            "score": -0.66,
+            "text": "카카오 분할은 기회입니다. 카카오 분할('27/03/01) -&gt; 카카오AI(39%), 카카오X(61%) 카카오AI를 3만원 전/후에 살 수 있는 둘도 없는 신이 주신 기회입니다. 내년 3월 1일까지이므로 천천히 모아가시면 됩니다. 공매도와 조막손 세력이 주가를 너무 오랜시간 눌렀으",
             "url": "https://stock.naver.com/domestic/stock/035720/discussion",
-            "w": 4.9
+            "w": 5.2
           }
         ]
       },
       "news": [
         {
-          "title": "3년 사법 족쇄 벗은 카카오…AI 플랫폼 전환 속도 낸다 | 한국경제",
-          "url": "https://www.hankyung.com/article/2026120732831",
-          "ts": "2026-12-07",
-          "score": 0.96,
+          "title": "Kakao delays split into AI, investment units to March 2027",
+          "url": "https://www.techinasia.com/news/kakao-delays-split-ai-investment-units-march-2027",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "$1.1b Kakao-TPG arbitration pits exit rights against shareholder protection - The Korea Herald",
-          "url": "https://www.koreaherald.com/article/10961491",
-          "ts": "2026-12-07",
-          "score": -0.38,
+          "title": "Kakao pushes planned split back to March - The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10963050",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "[장중수급포착] 카카오, 외국인/기관 동시 순매수… 주가 +1.48%",
-          "url": "https://newspim.com/news/view/20261207000482",
-          "ts": "2026-12-07",
-          "score": 0.92,
+          "title": "Kakao delays spin-off to March as relisting review needs more time - CHOSUNBIZ",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/08/RGVVLC7YFZHNVNYPPE2TWFEDNQ/",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "코스피 5% 급락 속 인터넷·게임 약세…SW 3곳만 '빨간불' | 랑펀미디어",
-          "url": "https://www.langfunmedia.com/articles/794777",
-          "ts": "2026-12-06",
-          "score": -1.0,
+          "title": "카카오,‘AI·투자’ 회사 분리 내년 3월로 또 연기",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/08/36QVQSZXGRCCBA47SNGVOSKUYI/",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "내년 둘로 나뉘는 카카오…AI 수익화·계열사 투자 성과 시험대",
-          "url": "https://www.kukinews.com/article/view/kuk202612040190",
-          "ts": "2026-12-06",
-          "score": 0.66,
+          "title": "카카오 인적분할 3월로 연기... \"재상장 예비심사 일정 추가\"-경제ㅣ한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026120814380002433",
+          "ts": "2026-12-08",
+          "score": 0.0,
           "provider": "exa"
         },
         {
-          "title": "Facing a 1.5 Trillion Won Compensation Crisis?…The 'Negotiation Calculus' Behind Kakao and TPG’s International Arbitration - EDAILY",
-          "url": "https://en.edaily.co.kr/news/eda202612045276/",
-          "ts": "2026-12-04",
-          "score": -0.38,
+          "title": "Kakao Delays Spinoff Again to March, Drops Mobility From Consolidation - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/08/kakao-delays-spinoff-again-to-march-drops-mobility-from",
+          "ts": "2026-12-08",
+          "score": -0.66,
           "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is neutral (-0.02) across 936 posts; sources disagree (naver -0.03, telegram +0.26). The model forecasts 30,661 for 2026-12-08 (-0.61%, 68% range 29,855–31,490), with support at 28,350 and resistance at 32,886. Position: FLAT (predicted move below noise).",
+        "thesis": "The crowd is neutral (-0.03) across 1,017 posts; sources disagree (naver -0.04, telegram +0.26). The model forecasts 31,039 for 2026-12-09 (-0.68%, 68% range 30,342–31,753), with support at 28,350 and resistance at 32,886. Position: SHORT with stop 33,209 and target 28,350 (R:R 1.48).",
         "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
@@ -2113,36 +2123,36 @@
       "name": "Hyundai Motor",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 268000.0,
-      "price_date": "2026-12-07",
-      "ret_1d": -0.005581409838194773,
-      "ret_5d": -0.050920090427256426,
-      "mentions": 2670,
+      "price": 270500.0,
+      "price_date": "2026-12-08",
+      "ret_1d": 0.009285117775679197,
+      "ret_5d": -0.03451750488271266,
+      "mentions": 2938,
       "mentions_by_source": {
-        "naver": 2645,
-        "telegram": 25
+        "naver": 2912,
+        "telegram": 26
       },
       "sent_by_source": {
-        "naver": 0.03762339719046927,
-        "telegram": 0.3565684783971603
+        "naver": 0.05640304393271834,
+        "telegram": 0.3829729070481108
       },
-      "engagement": 7633.833555987799,
-      "sentiment_social": 0.0436435044056249,
-      "sentiment_news": 0.16724532965824146,
-      "sentiment_score": 0.07454396071877904,
+      "engagement": 8257.774386716008,
+      "sentiment_social": 0.06250712211113224,
+      "sentiment_news": 0.07732552757337019,
+      "sentiment_score": 0.06621172347669173,
       "sentiment_label": "Neutral",
-      "sentiment_momentum": 0.030776668929660377,
-      "after_close_posts": 142,
-      "after_close_sentiment": 0.028317836930045893,
-      "news_count": 23,
-      "mention_z": 0.41978540502640854,
-      "pred_session": "2026-12-08",
-      "pred_close": 267510.9609328779,
-      "pred_ret": -0.0018264395642554197,
-      "pred_ret_price_only": 0.0016517257938661774,
-      "pred_low_68": 255571.0283296511,
-      "pred_high_68": 280008.711030135,
-      "direction": "Flat",
+      "sentiment_momentum": 0.04775423901908653,
+      "after_close_posts": 133,
+      "after_close_sentiment": 0.06976993909061714,
+      "news_count": 22,
+      "mention_z": 0.03855536938678349,
+      "pred_session": "2026-12-09",
+      "pred_close": 269646.96167391055,
+      "pred_ret": -0.003158544232604693,
+      "pred_ret_price_only": -0.0022699664728999007,
+      "pred_low_68": 261555.07911426382,
+      "pred_high_68": 277989.18754014064,
+      "direction": "Down",
       "position": "FLAT",
       "reason": "predicted move below noise",
       "entry": null,
@@ -2150,14 +2160,14 @@
       "target": null,
       "rr": null,
       "levels": {
-        "price": 268000.0,
-        "atr": 15571.42857142857,
+        "price": 270500.0,
+        "atr": 14357.142857142857,
         "pivots": {
-          "P": 266833.3333333333,
-          "R1": 272666.6666666666,
-          "S1": 262166.6666666666,
-          "R2": 277333.3333333333,
-          "S2": 256333.3333333333
+          "P": 269666.6666666667,
+          "R1": 271333.3333333334,
+          "S1": 268833.3333333334,
+          "R2": 272166.6666666667,
+          "S2": 267166.6666666667
         },
         "poc": 278233.3333333334,
         "support": 240500.0,
@@ -2168,56 +2178,56 @@
           {
             "price": 284000.0,
             "touches": 3,
-            "strength": 4.899441340782123
+            "strength": 4.888268156424581
           },
           {
             "price": 433333.3333333333,
             "touches": 3,
-            "strength": 4.229050279329609
+            "strength": 4.217877094972067
           },
           {
             "price": 459000.0,
             "touches": 3,
-            "strength": 4.162011173184357
+            "strength": 4.150837988826815
           },
           {
             "price": 512666.6666666667,
             "touches": 3,
-            "strength": 3.804469273743017
+            "strength": 3.793296089385475
           },
           {
             "price": 308750.0,
             "touches": 2,
-            "strength": 3.7541899441340782
-          },
-          {
-            "price": 568333.3333333334,
-            "touches": 3,
-            "strength": 3.64804469273743
+            "strength": 3.7430167597765363
           },
           {
             "price": 326000.0,
             "touches": 2,
-            "strength": 3.6201117318435756
+            "strength": 3.6089385474860336
           },
           {
             "price": 377750.0,
             "touches": 2,
-            "strength": 3.2960893854748603
+            "strength": 3.2849162011173183
+          },
+          {
+            "price": 240500.0,
+            "touches": 1,
+            "strength": 2.877094972067039
           }
         ],
         "crowd_levels": [
           {
             "price": 300000.0,
-            "mentions": 77
+            "mentions": 94
           },
           {
             "price": 280000.0,
-            "mentions": 29
+            "mentions": 34
           },
           {
             "price": 270000.0,
-            "mentions": 23
+            "mentions": 30
           }
         ]
       },
@@ -2242,11 +2252,11 @@
           },
           {
             "source": "telegram",
-            "ts": "2026-12-03 02:27",
+            "ts": "2026-12-08 06:51",
             "score": 0.83,
-            "text": "현대차, 반등장에서 아쉬웠던 자리 최근 반등장에서 현대차는 11월 23일 저점 240,500원에서 278,000원까지 약 15% 이상 올랐습니다. 저점 대비 적지 않은 반등이지만, 1주 만에 30% 넘게 오른 대형주들과 비교하면 아쉬운 흐름이네요. 이격으로 보면 아직 깊은 자리입니다. ",
-            "url": "https://t.me/sejongdata2013/12650",
-            "w": 6.4
+            "text": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://yeouidonews.com/ <12월 8일 보고서‧기사‧특징주> ▶️보고서 지주 : 주가누르기방지법 통과, 어떤 지주회사를 볼까?(키움) -PBR이 낮고 견조한",
+            "url": "https://t.me/YeouidoStory2/120783",
+            "w": 7.4
           }
         ],
         "bear": [
@@ -2268,27 +2278,34 @@
           },
           {
             "source": "naver",
-            "ts": "2026-12-02 13:06",
-            "score": -0.66,
-            "text": "열받아서 항의방문 꽤나 오랜 주식 경험으로 개잡주는 쳐다도 안 보는 사람인데 어쩌다가 고가에 처물리게 되었습니다. 금액도 몇천 수준이 아닙니다. 이정도면 사기가 아닌지 너무 짜증이 나서 연차를 내고 친구와 함께 회사에 찾아 갔습니다. 당연하겠지만, 주주라고 해서 그냥 막 들여 보내 주지",
+            "ts": "2026-12-07 12:22",
+            "score": -0.98,
+            "text": "BYD.. 2026년 순이익 3%대 충격이다. BYD 한대 팔 때 순이익 꼴랑 50~60만원정도. 중국현지서 협력사에 줄돈이 없어 넘치는 재고를 전세계에 싸게 보급. 한대를 수출하면 부가세 13%씩 돌려받음. 이 목돈으로 연명. 차값으로 순이익 포기하고 본전치기를 해도, 약 270일이나",
             "url": "https://stock.naver.com/domestic/stock/005380/discussion",
-            "w": 5.2
+            "w": 5.5
           }
         ]
       },
       "news": [
         {
-          "title": "Hyundai Motor Group Chairman Chung Eui-sun Opens the Era of 'Domestic Luxury Electric Vehicles'… Positions Ulsan as a Future Manufacturing Hub - MoneyToday",
-          "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120716322767377",
-          "ts": "2026-12-07",
-          "score": 0.0,
+          "title": "KIA | South Korean shares gain over 3% as chipmakers jump on AI optimism",
+          "url": "https://www.stockopedia.com/share-prices/kia-KRX:000270/news/south-korean-shares-gain-over-3-as-chipmakers-jump-on-ai-optimism-019ff4c9-5578-787b-8a4a-ac8026668994/",
+          "ts": "2026-12-08",
+          "score": 0.98,
           "provider": "exa"
         },
         {
-          "title": "Euisun Chung and 8 others reported to police; Hyundai Motor Chinese parts scandal widens : Business/Industry : JKN",
-          "url": "https://news.jkn.co.kr/editions/english/post/1149501",
+          "title": "[마감] 코스피, AI 악재 속 외국인 매도에 0.34% 하락…5220선 후퇴 By 알파경제 alphabiz",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2200968",
           "ts": "2026-12-07",
-          "score": 0.83,
+          "score": -1.0,
+          "provider": "exa"
+        },
+        {
+          "title": "Chung Eui-sun ushers in era of homegrown luxury EVs, positions Ulsan as future manufacturing hub - MoneyToday",
+          "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120716322767377",
+          "ts": "2026-12-07",
+          "score": 0.38,
           "provider": "exa"
         },
         {
@@ -2311,17 +2328,10 @@
           "ts": "2026-12-04",
           "score": 0.66,
           "provider": "exa"
-        },
-        {
-          "title": "현대차 4.11% 급락…11월 美 판매 11.8%↓에 판매 격차 재확인 | SBHNews",
-          "url": "https://www.sbhnews.com/news/hyundai-motor-stock-drop-us-sales-bf5ae00e-2026-12-04-PM-03-15",
-          "ts": "2026-12-04",
-          "score": -1.0,
-          "provider": "exa"
         }
       ],
       "thesis": {
-        "thesis": "The crowd is neutral (+0.07) across 2,670 posts; sources disagree (naver +0.04, telegram +0.36). The model forecasts 267,511 for 2026-12-08 (-0.18%, 68% range 255,571–280,009), with support at 240,500 and resistance at 284,000. Position: FLAT (predicted move below noise).",
+        "thesis": "The crowd is neutral (+0.07) across 2,938 posts; sources agree (naver +0.06, telegram +0.38). The model forecasts 269,647 for 2026-12-09 (-0.32%, 68% range 261,555–277,989), with support at 240,500 and resistance at 284,000. Position: FLAT (predicted move below noise).",
         "key_risk": "A break of resistance would invalidate the setup.",
         "confidence": "low",
         "author": "template"
@@ -2332,10 +2342,10 @@
     {
       "scope": "ALL",
       "model": "naive",
-      "n": 30,
-      "sessions": 3,
-      "MAE_pct": 2.300330987641893,
-      "RMSE_pct": 2.79951014560223,
+      "n": 40,
+      "sessions": 4,
+      "MAE_pct": 2.2117909060929954,
+      "RMSE_pct": 2.649444098128357,
       "dir_hits": NaN,
       "dir_n": NaN,
       "dir_acc_pct": NaN,
@@ -2345,36 +2355,36 @@
     {
       "scope": "ALL",
       "model": "price_only",
-      "n": 30,
-      "sessions": 3,
-      "MAE_pct": 2.1971374048306727,
-      "RMSE_pct": 2.676544348259731,
-      "dir_hits": 16.0,
-      "dir_n": 30.0,
-      "dir_acc_pct": 53.333333333333336,
-      "dir_p_value": 0.855535551905632,
-      "MAE_vs_naive_pct": 4.486031939125669
+      "n": 40,
+      "sessions": 4,
+      "MAE_pct": 2.149227911894362,
+      "RMSE_pct": 2.558967652205677,
+      "dir_hits": 23.0,
+      "dir_n": 40.0,
+      "dir_acc_pct": 57.5,
+      "dir_p_value": 0.42959050784338615,
+      "MAE_vs_naive_pct": 2.828612507008967
     },
     {
       "scope": "ALL",
       "model": "sentiment",
-      "n": 30,
-      "sessions": 3,
-      "MAE_pct": 2.3476702442742865,
-      "RMSE_pct": 2.8697206404541347,
+      "n": 40,
+      "sessions": 4,
+      "MAE_pct": 2.3516143807040106,
+      "RMSE_pct": 2.774248767210291,
       "dir_hits": 16.0,
-      "dir_n": 30.0,
-      "dir_acc_pct": 53.333333333333336,
-      "dir_p_value": 0.855535551905632,
-      "MAE_vs_naive_pct": -2.057932396977438
+      "dir_n": 40.0,
+      "dir_acc_pct": 40.0,
+      "dir_p_value": 0.26818725105476915,
+      "MAE_vs_naive_pct": -6.3217311467296655
     },
     {
       "scope": "HKEX",
       "model": "naive",
-      "n": 15,
-      "sessions": 3,
-      "MAE_pct": 1.7080463018806402,
-      "RMSE_pct": 1.932834379191839,
+      "n": 20,
+      "sessions": 4,
+      "MAE_pct": 1.912960217546134,
+      "RMSE_pct": 2.1162024112994957,
       "dir_hits": NaN,
       "dir_n": NaN,
       "dir_acc_pct": NaN,
@@ -2384,36 +2394,36 @@
     {
       "scope": "HKEX",
       "model": "price_only",
-      "n": 15,
-      "sessions": 3,
-      "MAE_pct": 1.4710637493200678,
-      "RMSE_pct": 1.7342697721493543,
-      "dir_hits": 11.0,
-      "dir_n": 15.0,
-      "dir_acc_pct": 73.33333333333333,
-      "dir_p_value": 0.11846923828125,
-      "MAE_vs_naive_pct": 13.874480586366037
+      "n": 20,
+      "sessions": 4,
+      "MAE_pct": 1.7655917872289255,
+      "RMSE_pct": 2.0194164337812395,
+      "dir_hits": 14.0,
+      "dir_n": 20.0,
+      "dir_acc_pct": 70.0,
+      "dir_p_value": 0.11531829833984375,
+      "MAE_vs_naive_pct": 7.70368505134135
     },
     {
       "scope": "HKEX",
       "model": "sentiment",
-      "n": 15,
-      "sessions": 3,
-      "MAE_pct": 1.7190614461224816,
-      "RMSE_pct": 2.0152463023623475,
-      "dir_hits": 8.0,
-      "dir_n": 15.0,
-      "dir_acc_pct": 53.333333333333336,
-      "dir_p_value": 1.0,
-      "MAE_vs_naive_pct": -0.6448972858471786
+      "n": 20,
+      "sessions": 4,
+      "MAE_pct": 2.053194165832683,
+      "RMSE_pct": 2.3244529114457957,
+      "dir_hits": 9.0,
+      "dir_n": 20.0,
+      "dir_acc_pct": 45.0,
+      "dir_p_value": 0.8238029479980469,
+      "MAE_vs_naive_pct": -7.330729985929106
     },
     {
       "scope": "KRX",
       "model": "naive",
-      "n": 15,
-      "sessions": 3,
-      "MAE_pct": 2.892615673403145,
-      "RMSE_pct": 3.4552373830568763,
+      "n": 20,
+      "sessions": 4,
+      "MAE_pct": 2.510621594639856,
+      "RMSE_pct": 3.0920535914865,
       "dir_hits": NaN,
       "dir_n": NaN,
       "dir_acc_pct": NaN,
@@ -2423,51 +2433,241 @@
     {
       "scope": "KRX",
       "model": "price_only",
-      "n": 15,
-      "sessions": 3,
-      "MAE_pct": 2.9232110603412766,
-      "RMSE_pct": 3.3645337944225258,
-      "dir_hits": 5.0,
-      "dir_n": 15.0,
-      "dir_acc_pct": 33.333333333333336,
-      "dir_p_value": 0.3017578125,
-      "MAE_vs_naive_pct": -1.0577066016563617
+      "n": 20,
+      "sessions": 4,
+      "MAE_pct": 2.5328640365597983,
+      "RMSE_pct": 3.003096428196127,
+      "dir_hits": 9.0,
+      "dir_n": 20.0,
+      "dir_acc_pct": 45.0,
+      "dir_p_value": 0.8238029479980469,
+      "MAE_vs_naive_pct": -0.8859336654886427
     },
     {
       "scope": "KRX",
       "model": "sentiment",
-      "n": 15,
-      "sessions": 3,
-      "MAE_pct": 2.976279042426091,
-      "RMSE_pct": 3.522694345144334,
-      "dir_hits": 8.0,
-      "dir_n": 15.0,
-      "dir_acc_pct": 53.333333333333336,
-      "dir_p_value": 1.0,
-      "MAE_vs_naive_pct": -2.892308500994761
+      "n": 20,
+      "sessions": 4,
+      "MAE_pct": 2.650034595575338,
+      "RMSE_pct": 3.1606694080853828,
+      "dir_hits": 7.0,
+      "dir_n": 20.0,
+      "dir_acc_pct": 35.0,
+      "dir_p_value": 0.26317596435546875,
+      "MAE_vs_naive_pct": -5.552927658756981
     }
   ],
   "stage2_coefs": {
-    "sent_social": 0.00017,
-    "sent_news": 0.00016,
-    "d_sent": 0.0002,
-    "mention_z": 0.00077,
-    "bull_minus_bear": -0.00014
+    "sent_social": 0.00022,
+    "sent_news": 0.00053,
+    "d_sent": 0.00062,
+    "mention_z": 0.0013,
+    "bull_minus_bear": -0.00022
   },
   "stage1_coefs": {
     "ret_1": 1e-05,
-    "ret_5": -0.00313,
-    "vol_10": 0.0013,
-    "rsi_c": -0.00122,
-    "dist_sma20": -0.00033,
-    "range_pos": 0.00354,
-    "vol_z": 0.00082,
-    "mkt_ret_1": -0.0015
+    "ret_5": -0.00314,
+    "vol_10": 0.00113,
+    "rsi_c": -9e-05,
+    "dist_sma20": -0.00093,
+    "range_pos": 0.00309,
+    "vol_z": 0.00093,
+    "mkt_ret_1": -0.00148
   },
   "track_record": {
-    "scored": 60,
+    "scored": 70,
     "pending": 0,
     "rows": [
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "000660.KS",
+        "exchange": "KRX",
+        "base_date": "2026-12-07",
+        "base_close": 1234000.0,
+        "target_session": "2026-12-08",
+        "pred_close": 1232697.9656626603,
+        "pred_ret": -0.001055690219385471,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 1270000.0,
+        "actual_ret": 0.02875597498730394,
+        "abs_err_pct": 2.9371680580582433,
+        "naive_abs_err_pct": 2.8346456692913384,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "005380.KS",
+        "exchange": "KRX",
+        "base_date": "2026-12-07",
+        "base_close": 268000.0,
+        "target_session": "2026-12-08",
+        "pred_close": 267510.9609328779,
+        "pred_ret": -0.0018264395642554197,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 270500.0,
+        "actual_ret": 0.009285117775679478,
+        "abs_err_pct": 1.1050052004148228,
+        "naive_abs_err_pct": 0.9242144177449169,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "005930.KS",
+        "exchange": "KRX",
+        "base_date": "2026-12-07",
+        "base_close": 185500.0,
+        "target_session": "2026-12-08",
+        "pred_close": 185218.9201238188,
+        "pred_ret": -0.0015164045576570684,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 187000.0,
+        "actual_ret": 0.008053734807096825,
+        "abs_err_pct": 0.9524491316477026,
+        "naive_abs_err_pct": 0.8021390374331551,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "035420.KS",
+        "exchange": "KRX",
+        "base_date": "2026-12-07",
+        "base_close": 161300.0,
+        "target_session": "2026-12-08",
+        "pred_close": 160385.24001704316,
+        "pred_ret": -0.005687313776705182,
+        "position": "SHORT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 162900.0,
+        "actual_ret": 0.009870530476836266,
+        "abs_err_pct": 1.5437446181441592,
+        "naive_abs_err_pct": 0.9821976672805403,
+        "direction_hit": false,
+        "position_pnl_pct": -0.9870530476836266
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "035720.KS",
+        "exchange": "KRX",
+        "base_date": "2026-12-07",
+        "base_close": 30850.0,
+        "target_session": "2026-12-08",
+        "pred_close": 30661.283737313515,
+        "pred_ret": -0.006136007682707212,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 31250.0,
+        "actual_ret": 0.01288262583101361,
+        "abs_err_pct": 1.883892040596751,
+        "naive_abs_err_pct": 1.28,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "0700.HK",
+        "exchange": "HKEX",
+        "base_date": "2026-12-07",
+        "base_close": 339.20001220703125,
+        "target_session": "2026-12-08",
+        "pred_close": 337.13130554434196,
+        "pred_ret": -0.0061174547440471985,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 349.4,
+        "actual_ret": 0.02962745779449865,
+        "abs_err_pct": 3.511360748614202,
+        "naive_abs_err_pct": 2.919286718079201,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "1211.HK",
+        "exchange": "HKEX",
+        "base_date": "2026-12-07",
+        "base_close": 56.45000076293945,
+        "target_session": "2026-12-08",
+        "pred_close": 56.20571873129751,
+        "pred_ret": -0.0043367956035564115,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 55.0,
+        "actual_ret": -0.026022118878513596,
+        "abs_err_pct": 2.19221587508638,
+        "naive_abs_err_pct": 2.6363650235262783,
+        "direction_hit": true,
+        "position_pnl_pct": -0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "1810.HK",
+        "exchange": "HKEX",
+        "base_date": "2026-12-07",
+        "base_close": 24.200000762939453,
+        "target_session": "2026-12-08",
+        "pred_close": 24.111259595390404,
+        "pred_ret": -0.003673730169621877,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 24.96,
+        "actual_ret": 0.03092187881216305,
+        "abs_err_pct": 3.4004022620576793,
+        "naive_abs_err_pct": 3.0448687382233484,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "3690.HK",
+        "exchange": "HKEX",
+        "base_date": "2026-12-07",
+        "base_close": 66.05000305175781,
+        "target_session": "2026-12-08",
+        "pred_close": 65.86207868677482,
+        "pred_ret": -0.0028492385176484675,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 67.8,
+        "actual_ret": 0.026150117774264795,
+        "abs_err_pct": 2.8582910224560103,
+        "naive_abs_err_pct": 2.581116442835081,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
+      {
+        "run_at": "2026-12-07T23:20:35.620733+00:00",
+        "ticker": "9988.HK",
+        "exchange": "HKEX",
+        "base_date": "2026-12-07",
+        "base_close": 84.55000305175781,
+        "target_session": "2026-12-08",
+        "pred_close": 84.02895666159715,
+        "pred_ret": -0.006181649836556984,
+        "position": "FLAT",
+        "status": "scored",
+        "actual_date": "2026-12-08",
+        "actual_close": 85.8,
+        "actual_ret": 0.014675895055208266,
+        "abs_err_pct": 2.064153075061594,
+        "naive_abs_err_pct": 1.4568729000491663,
+        "direction_hit": false,
+        "position_pnl_pct": 0.0
+      },
       {
         "run_at": "2026-11-16T19:53:03.567691+00:00",
         "ticker": "000660.KS",
@@ -3417,208 +3617,18 @@
         "naive_abs_err_pct": 2.9527559498577562,
         "direction_hit": true,
         "position_pnl_pct": -0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "000660.KS",
-        "exchange": "KRX",
-        "base_date": "2026-11-06",
-        "base_close": 1132000.0,
-        "target_session": "2026-11-09",
-        "pred_close": 1147892.1640519989,
-        "pred_ret": 0.013941379951718028,
-        "position": "FLAT",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 1136000.0,
-        "actual_ret": 0.0035273405179684406,
-        "abs_err_pct": 1.0468454271125769,
-        "naive_abs_err_pct": 0.352112676056338,
-        "direction_hit": true,
-        "position_pnl_pct": 0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "005380.KS",
-        "exchange": "KRX",
-        "base_date": "2026-11-06",
-        "base_close": 279500.0,
-        "target_session": "2026-11-09",
-        "pred_close": 280020.6390047651,
-        "pred_ret": 0.0018610185888971056,
-        "position": "FLAT",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 271500.0,
-        "actual_ret": -0.029040153221163687,
-        "abs_err_pct": 3.1383569078324416,
-        "naive_abs_err_pct": 2.9465930018416207,
-        "direction_hit": false,
-        "position_pnl_pct": -0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "005930.KS",
-        "exchange": "KRX",
-        "base_date": "2026-11-06",
-        "base_close": 188700.0,
-        "target_session": "2026-11-09",
-        "pred_close": 190780.38786459476,
-        "pred_ret": 0.010964512386904384,
-        "position": "FLAT",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 189900.0,
-        "actual_ret": 0.006339165443735676,
-        "abs_err_pct": 0.46360603717469995,
-        "naive_abs_err_pct": 0.631911532385466,
-        "direction_hit": true,
-        "position_pnl_pct": 0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "035420.KS",
-        "exchange": "KRX",
-        "base_date": "2026-11-06",
-        "base_close": 190200.0,
-        "target_session": "2026-11-09",
-        "pred_close": 192063.13668097078,
-        "pred_ret": 0.009748004741550895,
-        "position": "LONG",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 187100.0,
-        "actual_ret": -0.01643291683124601,
-        "abs_err_pct": 2.652665249049056,
-        "naive_abs_err_pct": 1.6568679850347408,
-        "direction_hit": false,
-        "position_pnl_pct": -1.643291683124601
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "035720.KS",
-        "exchange": "KRX",
-        "base_date": "2026-11-06",
-        "base_close": 32300.0,
-        "target_session": "2026-11-09",
-        "pred_close": 32586.595777378174,
-        "pred_ret": 0.008833801116409131,
-        "position": "FLAT",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 32100.0,
-        "actual_ret": -0.006211200092640636,
-        "abs_err_pct": 1.5158746958821614,
-        "naive_abs_err_pct": 0.6230529595015576,
-        "direction_hit": false,
-        "position_pnl_pct": -0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "0700.HK",
-        "exchange": "HKEX",
-        "base_date": "2026-11-06",
-        "base_close": 419.79998779296875,
-        "target_session": "2026-11-09",
-        "pred_close": 422.93094544893086,
-        "pred_ret": 0.007430537881583477,
-        "position": "LONG",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 418.3999938964844,
-        "actual_ret": -0.0033404801453646954,
-        "abs_err_pct": 1.0829234269939967,
-        "naive_abs_err_pct": 0.33460657669864713,
-        "direction_hit": false,
-        "position_pnl_pct": -0.33404801453646954
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "1211.HK",
-        "exchange": "HKEX",
-        "base_date": "2026-11-06",
-        "base_close": 74.1500015258789,
-        "target_session": "2026-11-09",
-        "pred_close": 74.30003208840438,
-        "pred_ret": 0.002021294437643354,
-        "position": "FLAT",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 72.44999694824219,
-        "actual_ret": -0.023193462517783956,
-        "abs_err_pct": 2.553533772380756,
-        "naive_abs_err_pct": 2.3464522418837244,
-        "direction_hit": false,
-        "position_pnl_pct": -0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "1810.HK",
-        "exchange": "HKEX",
-        "base_date": "2026-11-06",
-        "base_close": 30.3799991607666,
-        "target_session": "2026-11-09",
-        "pred_close": 30.5817062316467,
-        "pred_ret": 0.006617525073204908,
-        "position": "FLAT",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 30.100000381469727,
-        "actual_ret": -0.009259285114847776,
-        "abs_err_pct": 1.6003516414355985,
-        "naive_abs_err_pct": 0.9302284908582555,
-        "direction_hit": false,
-        "position_pnl_pct": -0.0
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "3690.HK",
-        "exchange": "HKEX",
-        "base_date": "2026-11-06",
-        "base_close": 80.4000015258789,
-        "target_session": "2026-11-09",
-        "pred_close": 81.39430397345568,
-        "pred_ret": 0.01229109964049054,
-        "position": "LONG",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 75.1500015258789,
-        "actual_ret": -0.06752805866008743,
-        "abs_err_pct": 8.309118191336912,
-        "naive_abs_err_pct": 6.986027802264371,
-        "direction_hit": false,
-        "position_pnl_pct": -6.752805866008743
-      },
-      {
-        "run_at": "2026-11-09T20:10:02.442230+00:00",
-        "ticker": "9988.HK",
-        "exchange": "HKEX",
-        "base_date": "2026-11-06",
-        "base_close": 104.9000015258789,
-        "target_session": "2026-11-09",
-        "pred_close": 105.78634896337856,
-        "pred_ret": 0.00841395434007252,
-        "position": "LONG",
-        "status": "scored",
-        "actual_date": "2026-11-09",
-        "actual_close": 104.5999984741211,
-        "actual_ret": -0.0028639929052148346,
-        "abs_err_pct": 1.13417830455416,
-        "naive_abs_err_pct": 0.2868098050996012,
-        "direction_hit": false,
-        "position_pnl_pct": -0.28639929052148344
       }
     ],
-    "sessions": 6,
-    "direction_hit_pct": 60.0,
-    "mae_pct": 2.258029897267756,
-    "naive_mae_pct": 2.295237443976528,
-    "trades": 10,
-    "avg_trade_pnl_pct": 0.24250089196309726
+    "sessions": 7,
+    "direction_hit_pct": 52.85714285714286,
+    "mae_pct": 2.2561496552600424,
+    "naive_mae_pct": 2.245370760757924,
+    "trades": 11,
+    "avg_trade_pnl_pct": 0.13072326108612242
   },
   "analyst": "template",
   "briefs": {
-    "KRX": "Breadth: 2 bullish, 0 bearish, 3 neutral of 5 names. Most bullish 000660.KS (+0.16), most bearish 035720.KS (-0.02); the loudest board is 000660.KS with 24,538 posts. Out of sample the sentiment model's price error is 2.98% vs 2.89% for a random walk over 3 sessions, so it does not beat the naive baseline; weight the forecast lightly.",
-    "HKEX": "Breadth: 1 bullish, 1 bearish, 3 neutral of 5 names. Most bullish 0700.HK (+0.08), most bearish 1211.HK (-0.10); the loudest board is 9988.HK with 106 posts. Out of sample the sentiment model's price error is 1.72% vs 1.71% for a random walk over 3 sessions, so it does not beat the naive baseline; weight the forecast lightly."
+    "HKEX": "Breadth: 2 bullish, 1 bearish, 2 neutral of 5 names. Most bullish 0700.HK (+0.22), most bearish 1211.HK (-0.14); the loudest board is 9988.HK with 101 posts. Out of sample the sentiment model's price error is 2.05% vs 1.91% for a random walk over 4 sessions, so it does not beat the naive baseline; weight the forecast lightly.",
+    "KRX": "Breadth: 1 bullish, 0 bearish, 4 neutral of 5 names. Most bullish 000660.KS (+0.10), most bearish 035720.KS (-0.03); the loudest board is 000660.KS with 25,718 posts. Out of sample the sentiment model's price error is 2.65% vs 2.51% for a random walk over 4 sessions, so it does not beat the naive baseline; weight the forecast lightly."
   }
 }

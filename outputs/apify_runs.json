@@ -133,5 +133,20 @@
     "console_url": "https://console.apify.com/view/runs/Ut0gZDg2EflaTUtxE",
     "items": 811,
     "logged_at": "2026-12-07T23:41:13.946274+00:00"
+  },
+  {
+    "mode": "apify",
+    "actor_id": "apify/cheerio-scraper",
+    "actor_actId": "YrQuEkowkNCLdk4j2",
+    "run_id": "WUNye4i9a7YRt4syj",
+    "dataset_id": "Ff8dOeqX7mnLtYLmz",
+    "status": "SUCCEEDED",
+    "started_at": "2026-12-08T21:36:07.869Z",
+    "finished_at": "2026-12-08T21:54:48.217Z",
+    "requests_finished": null,
+    "requests_failed": null,
+    "console_url": "https://console.apify.com/view/runs/WUNye4i9a7YRt4syj",
+    "items": 844,
+    "logged_at": "2026-12-08T21:54:53.605895+00:00"
   }
 ]
