@@ -3,140 +3,140 @@
     "provider": "exa",
     "ticker": "0700.HK",
     "query": "Tencent Holdings (0700.HK) stock news",
-    "request_id": "d2b46a49d0617c38a3e70ee4eeba223d",
+    "request_id": "3b34b16fb50a47fea57f46e78326c87d",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "0700.HK",
     "query": "騰訊 股價",
-    "request_id": "e2cadf184def9c0e4e17d3e4852e5d9c",
+    "request_id": "4f5d814968fad6f1a8f08bf893185655",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "9988.HK",
     "query": "Alibaba Group (9988.HK) stock news",
-    "request_id": "cbbec74e0aea72f847a08d28c732b709",
+    "request_id": "d1acd443c0bcc1cdc6a28ec65da984c9",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "9988.HK",
     "query": "阿里巴巴 股價",
-    "request_id": "f61fb24d4a0c848b7d8644e0227da5e2",
+    "request_id": "1050b1d4ea76ea298e0722cb38ebb451",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "1810.HK",
     "query": "Xiaomi Corp (1810.HK) stock news",
-    "request_id": "a3a86204f1a976e0a52ea21998be2601",
+    "request_id": "fe241582e401af9f931d27b072ba86a2",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "1810.HK",
     "query": "小米 股價",
-    "request_id": "f566b15b90b2f9ac700d22c62f2eef98",
+    "request_id": "ec610273675aafa0191ec1c19b40b38e",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "3690.HK",
     "query": "Meituan (3690.HK) stock news",
-    "request_id": "da1e1bd9b3d705b7d82c86122fd0cf5d",
+    "request_id": "77bb436fabc50cc2e02e8c15f0c430a2",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "3690.HK",
     "query": "美團 股價",
-    "request_id": "3012de16333722d06eff58c9573497a3",
+    "request_id": "9275df3fe2fbee368ac895bd51a7a8e2",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "1211.HK",
     "query": "BYD Company (1211.HK) stock news",
-    "request_id": "f1f3068683597755ece2506f37855024",
+    "request_id": "fa548e9bc7f76825f26265900b4220fd",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "1211.HK",
     "query": "比亞迪 股價",
-    "request_id": "f8d25a10fc01d51023b2ce0934d0f912",
+    "request_id": "bb2ff9596d098715bceee5089c53e48b",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "005930.KS",
     "query": "Samsung Electronics (005930.KS) stock news",
-    "request_id": "7735935188bb6bd5cfea097804091b37",
+    "request_id": "457c1c18edd346c3a40fd4ef76baa48c",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "005930.KS",
     "query": "삼성전자 주가",
-    "request_id": "1d02417cb1fff6b6884717129fc00822",
+    "request_id": "efa23180e7dd317a16ebb2860282ee1b",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "000660.KS",
     "query": "SK hynix (000660.KS) stock news",
-    "request_id": "70ff67d78eb49df0dd9620f23fb287d0",
+    "request_id": "08f2fffac97cb0d7ef77a9c74a04ddaa",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "000660.KS",
     "query": "하이닉스 주가",
-    "request_id": "59926243b30849f091dada2f6b5c1f41",
+    "request_id": "c0b46718db038721c6357538bf4e9927",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "035420.KS",
     "query": "NAVER Corp (035420.KS) stock news",
-    "request_id": "8c4ea41f10a7f5eee4f38cfac3cea434",
+    "request_id": "d0f9d5aa06f3c01b0111d1f7a2626c61",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "035420.KS",
     "query": "네이버 주가",
-    "request_id": "736fd5e2f0a0273b5644a73b2761947b",
+    "request_id": "dd326de9cab79748e958ece109d2febd",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "035720.KS",
     "query": "Kakao Corp (035720.KS) stock news",
-    "request_id": "a90559e1d7be8110109479f97b41a3a1",
+    "request_id": "40f3b10da2e43d7524049211157b4d11",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "035720.KS",
     "query": "카카오 주가",
-    "request_id": "0b529047cc88406502ec0f732ae8dbd8",
+    "request_id": "9b0a0bf85b9f2576750c545eb913fbe7",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "005380.KS",
     "query": "Hyundai Motor (005380.KS) stock news",
-    "request_id": "c2810a7a878278c45f9808965e865834",
+    "request_id": "6cc15879c10494b1ae4cbe199a56b13a",
     "results": 12
   },
   {
     "provider": "exa",
     "ticker": "005380.KS",
     "query": "현대차 주가",
-    "request_id": "5c8779e9a4d45c262d2d9b8a2830452f",
+    "request_id": "6c91c45ace70ff47e7395155efbfd84e",
     "results": 12
   }
 ]
